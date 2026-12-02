@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-11-29T03:09:36+00:00",
+  "updated_at_utc": "2026-12-02T17:43:11+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -12,66 +12,67 @@
     50,
     200
   ],
-  "total_matches": 150,
+  "total_matches": 190,
   "results": [
     {
-      "ticker": "ANET",
-      "close": 174.73,
-      "date": "2026-11-27",
-      "ma": 200,
-      "ma_value": 169.188,
-      "day_change_pct": 6.55,
-      "distance_pct": 3.28,
+      "ticker": "ILMN",
+      "close": 218.01,
+      "date": "2026-12-02",
+      "ma": 20,
+      "ma_value": 208.612,
+      "day_change_pct": 4.64,
+      "distance_pct": 4.51,
       "ma_periods": [
-        200
+        20
       ]
     },
     {
-      "ticker": "QCOM",
-      "close": 179.27,
-      "date": "2026-11-27",
+      "ticker": "HUM",
+      "close": 428.13,
+      "date": "2026-12-02",
+      "ma": 20,
+      "ma_value": 418.74,
+      "day_change_pct": 4.26,
+      "distance_pct": 2.24,
+      "ma_periods": [
+        20,
+        50
+      ]
+    },
+    {
+      "ticker": "WMB",
+      "close": 72.965,
+      "date": "2026-12-02",
       "ma": 200,
-      "ma_value": 170.228,
-      "day_change_pct": 6.29,
-      "distance_pct": 5.31,
+      "ma_value": 71.909,
+      "day_change_pct": 3.58,
+      "distance_pct": 1.47,
       "ma_periods": [
         200,
-        20
+        50
       ]
     },
     {
-      "ticker": "AXON",
-      "close": 363.48,
-      "date": "2026-11-27",
+      "ticker": "TMO",
+      "close": 700.69,
+      "date": "2026-12-02",
       "ma": 20,
-      "ma_value": 338.524,
-      "day_change_pct": 5.96,
-      "distance_pct": 7.37,
+      "ma_value": 694.101,
+      "day_change_pct": 3.51,
+      "distance_pct": 0.95,
       "ma_periods": [
-        20
+        20,
+        50
       ]
     },
     {
-      "ticker": "SWKS",
-      "close": 86.66,
-      "date": "2026-11-27",
-      "ma": 50,
-      "ma_value": 83.728,
-      "day_change_pct": 5.67,
-      "distance_pct": 3.5,
-      "ma_periods": [
-        50,
-        20
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "close": 172.17,
-      "date": "2026-11-27",
+      "ticker": "AMGN",
+      "close": 482.91,
+      "date": "2026-12-02",
       "ma": 20,
-      "ma_value": 165.1,
-      "day_change_pct": 5.24,
-      "distance_pct": 4.28,
+      "ma_value": 460.983,
+      "day_change_pct": 3.49,
+      "distance_pct": 4.76,
       "ma_periods": [
         20
       ]

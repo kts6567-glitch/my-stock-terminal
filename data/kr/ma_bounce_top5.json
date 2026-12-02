@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-11-29T03:12:20+00:00",
+  "updated_at_utc": "2026-12-02T17:45:59+00:00",
   "universe": "한국 대표종목 표본 (코스피·코스닥 전수 아님)",
   "universe_count": 78,
   "scanned_count": 77,
@@ -8,67 +8,68 @@
   "price_basis": "수정 종가",
   "results": [
     {
-      "ticker": "141080.KQ",
-      "close": 68900.0,
-      "date": "2026-11-27",
-      "ma": 20,
-      "ma_value": 58220.0,
-      "day_change_pct": 21.52,
-      "distance_pct": 18.34,
-      "company": "리가켐바이오",
-      "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "071050.KS",
-      "close": 143000.0,
-      "date": "2026-11-27",
-      "ma": 20,
-      "ma_value": 129305.0,
-      "day_change_pct": 13.49,
-      "distance_pct": 10.59,
-      "company": "한국금융지주",
-      "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "112040.KQ",
-      "close": 15600.0,
-      "date": "2026-11-27",
+      "ticker": "032830.KS",
+      "close": 274500.0,
+      "date": "2026-12-01",
       "ma": 50,
-      "ma_value": 14479.0,
-      "day_change_pct": 10.33,
-      "distance_pct": 7.74,
-      "company": "위메이드",
+      "ma_value": 258600.0,
+      "day_change_pct": 4.97,
+      "distance_pct": 6.15,
+      "company": "삼성생명",
       "ma_periods": [
         50
       ]
     },
     {
-      "ticker": "403870.KQ",
-      "close": 40900.0,
-      "date": "2026-11-27",
+      "ticker": "042660.KS",
+      "close": 48200.0,
+      "date": "2026-12-01",
       "ma": 20,
-      "ma_value": 38597.5,
-      "day_change_pct": 8.78,
-      "distance_pct": 5.97,
-      "company": "HPSP",
+      "ma_value": 45872.5,
+      "day_change_pct": 3.88,
+      "distance_pct": 5.07,
+      "company": "한화오션",
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "326030.KS",
-      "close": 97500.0,
-      "date": "2026-11-27",
-      "ma": 200,
-      "ma_value": 90041.5,
-      "day_change_pct": 7.73,
-      "distance_pct": 8.28,
-      "company": "SK바이오팜",
+      "ticker": "042700.KS",
+      "close": 173400.0,
+      "date": "2026-12-01",
+      "ma": 20,
+      "ma_value": 166955.0,
+      "day_change_pct": 3.28,
+      "distance_pct": 3.86,
+      "company": "한미반도체",
       "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "055550.KS",
+      "close": 87500.0,
+      "date": "2026-12-01",
+      "ma": 20,
+      "ma_value": 86300.0,
+      "day_change_pct": 2.46,
+      "distance_pct": 1.39,
+      "company": "신한지주",
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "086790.KS",
+      "close": 121100.0,
+      "date": "2026-12-01",
+      "ma": 20,
+      "ma_value": 120790.284,
+      "day_change_pct": 2.11,
+      "distance_pct": 0.26,
+      "company": "하나금융지주",
+      "ma_periods": [
+        20,
         200
       ]
     }
