@@ -1,14 +1,36 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-02T17:43:11+00:00",
+  "updated_at_utc": "2026-12-03T21:41:42+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
-  "scanned_count": 500,
+  "scanned_count": 499,
   "source": "Yahoo Finance via unofficial yfinance; data may be delayed or unavailable",
   "price_basis": "adjusted daily close",
   "threshold_pct": -3,
   "window": 20,
   "std_multiplier": 2,
-  "total_matches": 0,
-  "results": []
+  "total_matches": 3,
+  "results": [
+    {
+      "ticker": "HRL",
+      "close": 19.51,
+      "date": "2026-12-03",
+      "lower": 20.754,
+      "breach_pct": -5.99
+    },
+    {
+      "ticker": "DXCM",
+      "close": 71.54,
+      "date": "2026-12-03",
+      "lower": 75.741,
+      "breach_pct": -5.55
+    },
+    {
+      "ticker": "CPRT",
+      "close": 27.77,
+      "date": "2026-12-03",
+      "lower": 29.164,
+      "breach_pct": -4.78
+    }
+  ]
 }

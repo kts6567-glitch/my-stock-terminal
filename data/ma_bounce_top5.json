@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-02T17:43:11+00:00",
+  "updated_at_utc": "2026-12-03T21:41:42+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
-  "scanned_count": 500,
+  "scanned_count": 499,
   "source": "Yahoo Finance via unofficial yfinance; data may be delayed or unavailable",
   "price_basis": "adjusted daily close",
   "rule": "previous close within -3% to +1.5% of previous MA, latest close above latest MA and up on day",
@@ -12,67 +12,66 @@
     50,
     200
   ],
-  "total_matches": 190,
+  "total_matches": 100,
   "results": [
     {
-      "ticker": "ILMN",
-      "close": 218.01,
-      "date": "2026-12-02",
-      "ma": 20,
-      "ma_value": 208.612,
-      "day_change_pct": 4.64,
-      "distance_pct": 4.51,
+      "ticker": "CRWD",
+      "close": 271.62,
+      "date": "2026-12-03",
+      "ma": 50,
+      "ma_value": 244.263,
+      "day_change_pct": 13.53,
+      "distance_pct": 11.2,
       "ma_periods": [
+        50
+      ]
+    },
+    {
+      "ticker": "CSCO",
+      "close": 109.06,
+      "date": "2026-12-03",
+      "ma": 50,
+      "ma_value": 104.61,
+      "day_change_pct": 7.51,
+      "distance_pct": 4.25,
+      "ma_periods": [
+        50,
+        200
+      ]
+    },
+    {
+      "ticker": "AKAM",
+      "close": 101.44,
+      "date": "2026-12-03",
+      "ma": 50,
+      "ma_value": 94.629,
+      "day_change_pct": 6.81,
+      "distance_pct": 7.2,
+      "ma_periods": [
+        50
+      ]
+    },
+    {
+      "ticker": "LDOS",
+      "close": 140.83,
+      "date": "2026-12-03",
+      "ma": 200,
+      "ma_value": 134.329,
+      "day_change_pct": 6.71,
+      "distance_pct": 4.84,
+      "ma_periods": [
+        200,
         20
       ]
     },
     {
-      "ticker": "HUM",
-      "close": 428.13,
-      "date": "2026-12-02",
+      "ticker": "ACN",
+      "close": 249.7,
+      "date": "2026-12-03",
       "ma": 20,
-      "ma_value": 418.74,
-      "day_change_pct": 4.26,
-      "distance_pct": 2.24,
-      "ma_periods": [
-        20,
-        50
-      ]
-    },
-    {
-      "ticker": "WMB",
-      "close": 72.965,
-      "date": "2026-12-02",
-      "ma": 200,
-      "ma_value": 71.909,
-      "day_change_pct": 3.58,
-      "distance_pct": 1.47,
-      "ma_periods": [
-        200,
-        50
-      ]
-    },
-    {
-      "ticker": "TMO",
-      "close": 700.69,
-      "date": "2026-12-02",
-      "ma": 20,
-      "ma_value": 694.101,
-      "day_change_pct": 3.51,
-      "distance_pct": 0.95,
-      "ma_periods": [
-        20,
-        50
-      ]
-    },
-    {
-      "ticker": "AMGN",
-      "close": 482.91,
-      "date": "2026-12-02",
-      "ma": 20,
-      "ma_value": 460.983,
-      "day_change_pct": 3.49,
-      "distance_pct": 4.76,
+      "ma_value": 241.747,
+      "day_change_pct": 6.06,
+      "distance_pct": 3.29,
       "ma_periods": [
         20
       ]
