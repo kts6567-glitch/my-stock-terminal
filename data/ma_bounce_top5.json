@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-03T21:41:42+00:00",
+  "updated_at_utc": "2026-12-04T11:10:15+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
-  "scanned_count": 499,
+  "scanned_count": 498,
   "source": "Yahoo Finance via unofficial yfinance; data may be delayed or unavailable",
   "price_basis": "adjusted daily close",
   "rule": "previous close within -3% to +1.5% of previous MA, latest close above latest MA and up on day",

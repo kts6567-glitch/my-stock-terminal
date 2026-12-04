@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-03T21:44:28+00:00",
+  "updated_at_utc": "2026-12-04T11:12:29+00:00",
   "universe": "한국 대표종목 표본 (코스피·코스닥 전수 아님)",
   "universe_count": 78,
   "scanned_count": 77,
@@ -8,68 +8,18 @@
   "price_basis": "수정 종가",
   "results": [
     {
-      "ticker": "267260.KS",
-      "close": 592000.0,
-      "date": "2026-12-03",
-      "ma": 50,
-      "ma_value": 495868.563,
-      "day_change_pct": 20.08,
-      "distance_pct": 19.39,
-      "company": "HD현대일렉트릭",
-      "ma_periods": [
-        50
-      ]
-    },
-    {
-      "ticker": "103590.KS",
-      "close": 69100.0,
-      "date": "2026-12-03",
-      "ma": 50,
-      "ma_value": 62782.0,
-      "day_change_pct": 9.16,
-      "distance_pct": 10.06,
-      "company": "일진전기",
-      "ma_periods": [
-        50
-      ]
-    },
-    {
-      "ticker": "012330.KS",
-      "close": 355500.0,
-      "date": "2026-12-03",
+      "ticker": "086790.KS",
+      "close": 124000.0,
+      "date": "2026-12-04",
       "ma": 20,
-      "ma_value": 344950.0,
-      "day_change_pct": 5.8,
-      "distance_pct": 3.06,
-      "company": "현대모비스",
+      "ma_value": 121430.0,
+      "day_change_pct": 1.72,
+      "distance_pct": 2.12,
+      "company": "하나금융지주",
       "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "000990.KS",
-      "close": 81500.0,
-      "date": "2026-12-03",
-      "ma": 20,
-      "ma_value": 76540.0,
-      "day_change_pct": 5.57,
-      "distance_pct": 6.48,
-      "company": "DB하이텍",
-      "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "047810.KS",
-      "close": 114200.0,
-      "date": "2026-12-03",
-      "ma": 50,
-      "ma_value": 109554.0,
-      "day_change_pct": 4.87,
-      "distance_pct": 4.24,
-      "company": "한국항공우주",
-      "ma_periods": [
-        50
+        20,
+        50,
+        200
       ]
     }
   ]

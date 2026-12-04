@@ -1,11 +1,21 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-03T21:44:28+00:00",
+  "updated_at_utc": "2026-12-04T11:12:29+00:00",
   "items": [
+    {
+      "title": "[미장 브리핑] 뉴욕증시, 다우 하락... S&P 500 강보합 - 센머니",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UNFgyTExhYW9tUDBBVXVIS1JIcWlESzRtdmNpSDl1M0ZvLThkRDkydFFkVlBHQ0lVMjcwc1B1aDQ4Y2dfWFRINHZCNzlZZmlpb2xrdE9saExKLWtYS3MzdkEtb1FIQlpDMmpFUA?oc=5",
+      "published": "Fri, 04 Dec 2026 00:10:43 GMT"
+    },
     {
       "title": "[속보]뉴욕증시, 혼조 마감…S&P500·나스닥 ↑ - 아시아경제",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00NXM0RnhnRjdCanVhNUhuemJUX1VYSFpDQXFyZEhWaVFScHJNQnU0WERmcXJ3TEx2S29vTEx1YlJ3US1acDJhQjg1YlR2blctNlRUWnd3M1RZa1lqRTZnTg?oc=5",
       "published": "Thu, 03 Dec 2026 21:10:16 GMT"
+    },
+    {
+      "title": "뉴욕증시, AI발 보안 위협에 혼조…비트코인 급락·보안주 급등 - 산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tbHBkQWYzR3ZCNFY4QVpTZnJCbk9IVFMyX2ltSjU1NC1oVlVuSmNCMWYxbnJaWnFLRTJMYVBaOWF3WlQ3dzMzQ2NzTTVUWjkydjhlUUhiQjJEQUtZNUVOODI4dklwb0szRG9CdWNnUlXSAXRBVV95cUxORFl4dEVSZVM4SFlwdzZsb242WFlRMDc0X2FIT1BrYmtOZkVKdEppTEI4RDhuMWJYdDctTEZYdE5zeVVQWG5zOWM2cHJ6U0VMNFZ1NUVNOXNLeURCUzJsdmIwMmxHSGhjRFhMUmtld08xajJxQQ?oc=5",
+      "published": "Thu, 03 Dec 2026 22:10:51 GMT"
     },
     {
       "title": "[서울데이터랩]미 증시 혼조 마감…반도체 강세에 나스닥·S＆P500 상승, 다우는 하락 - 서울신문",
@@ -13,69 +23,59 @@
       "published": "Thu, 03 Dec 2026 21:10:36 GMT"
     },
     {
-      "title": "[뉴욕 증시] 다우 7거래일째 오름세...S&P500·나스닥·필리 지수 4거래일 만 하락 - 한양경제",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LNkZEaTA1OElJSDhBOEloLThGX240SFZzc0E5TDFkQ3R6MVhva0IwVURla0NzblY2VGpfcjQ3b24zT1N5MkZXVGFPTEh1SVozb0xVSHFXZXBoVXg5Z1l4eW5BV05RT3FEa0sxZkM0eXRZZw?oc=5",
-      "published": "Thu, 03 Dec 2026 00:46:15 GMT"
+      "title": "[뉴욕 증시] AI發 보안 위협·엔비디아 약세 … 3대 지수 혼조 마감 - 한양경제",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wU1N2OGNPQ1RVeHU1cGlSbWtLTGlyYm1CLTVRNE1UZmItMTI4d21PTUNjR1BWX0E2SGxnTnllX2Z3OXgyOXBmOHBnNUZrNTlETll6cXVQWkRianJaZ2lvYjZ5MjdSa2EzeWlwSTlZYkF3QQ?oc=5",
+      "published": "Fri, 04 Dec 2026 01:09:23 GMT"
     },
     {
-      "title": "뉴욕증시, 엔비디아 청문 부담에 나스닥 약세. 다우 7일 연속 상승과 ETF 11월 사상 최대 유입 (12/2 미국장) - 네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeENWNmdmd201bnVTaFVMUjhxRjVZallKSmRxb29NWm1DbndUQUNiR29zcFhqZWFkT3QwZldpTzJwa0RGUjJmUFUwT0ZIRlV0emN2VzRMS0I2dllIOXpFbVJzUlRXZEQ5emExTnZyOXE2YWozVFlYNjZkMTIwcklVaUxmTQ?oc=5",
-      "published": "Thu, 03 Dec 2026 02:25:00 GMT"
+      "title": "뉴욕증시, ‘양자 보안 공포’ 희비…나스닥·S&P500 강보합 vs 다우 0.2% 하락 - 글로벌금융신문",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4R0JSelJpU0JFYk1SUnp2bEJJRU1DWDZfZEpYR2xrN2VmaHdwSTVZQ21STVBnbTB6NW1QRW5XcnpjVzQ2ZU00c1JMc2dreXhwbWJ1MWtZOXluTjd4OVQtU081RWQ?oc=5",
+      "published": "Thu, 03 Dec 2026 23:10:00 GMT"
     },
     {
-      "title": "[해외시황] 뉴욕증시, 엔비디아發 기술주 약세에 '혼조'…나스닥 0.45%↓ - 프라임경제",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TWmpaUWI0UFJYODJ2c3ZudlJtc2lmR29qWTBvYzB1R3BUbUFRb1c5MnJVNzZzV1N0UUdtMVJxWEQtd08yVWYtNndsellmTEk3azBYekxzSXF0TUJ0d0ZPSXhmZHBpSW9zSUZtb3RVbzkzdw?oc=5",
-      "published": "Wed, 02 Dec 2026 23:48:07 GMT"
+      "title": "美 NSA, AI 보안 '경고'...미국증시 '혼조', 빅테크 '뚝', 보안주 '점프' - 초이스경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aUkJ0b1p4NzZwS244WFNhN2ViV1VteWx5X0d4NEdMWlJHU0dXVUZPZDZleFhHV2lqSnp4bWYxOGRXS3RUMHNDVVcyR0ctSXZXTWhFbzE0YlZMMlhqemRMNGVVcjM0Mmt5VEZNU2dmdljSAXNBVV95cUxPSDB2V09Db0QyYnNFSzU5bTdkMlZoTC1XRTU0UnlORTBmVlhjYldneGtMdEtZQ3NuQUtTSGtreGk3OGVSZ09vWDlCMC1MUGl2aURNQzQ3NDhjN2FMbHo5REN2RUUzLWpKN21rSnpkQnFubUNj?oc=5",
+      "published": "Thu, 03 Dec 2026 23:05:21 GMT"
     },
     {
-      "title": "뉴욕증시, AI 반도체주 약세에 혼조…다우 7거래일 연속 상승 - 산경투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3Mmp2YlM1UVNqcUNROTdZN1BtXzdEcHVDNWxieVJrRzgzVTRNTG42SjVKQ2VLYWplTzRYUFFSaTRYZmd2UnFNbEpIdFlGWkJuYmRfRUo1SGc4enZUd2labXkyVElxbElPQmZRVGNoMVrSAXRBVV95cUxPUGRTeFBRMjM2TFNGMGtTb0NFRDJidGZjS2YxSE91T0x0OVM1MHdvOEREYzNVQmpvV2lNZWlyTUx1ZVFwRDIzQXRzTU4zMDhnOGw4bDdvX2FRaHpNc0hSSzNXOC1NMzEyYmtCQjV2NDZQbHBtaQ?oc=5",
-      "published": "Wed, 02 Dec 2026 22:53:45 GMT"
+      "title": "뉴욕증시, AI 암호 위협 경고에 혼조…나스닥 반등·다우 7거래일 연속 상승 끝 - 뉴스톱",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0Z3RPLWV5eGlsRzlqUjJZMmprUTZ5OXc3QXBfVWJXcThMdWhVQS1mNDU2cUdKdUt2Sl9QM1luT2JUamp4djZKY3Z5ZldtZHIwQ0UwS1k3RzZLaFZ4OXc?oc=5",
+      "published": "Fri, 04 Dec 2026 00:28:43 GMT"
     },
     {
-      "title": "뉴욕증시, AI주 약세에 혼조 … 다우 7거래일 연속 상승 - 뉴데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbG1BMEhhV3lvTkJRbVFZbFpzcmdueHBCYjQ3YmhoOFVLbkpiTHlrZjF0bFhYRTAzQ0plX3FyV0hSVkFuQUd0R04yM2VRWC1fLVJwUV9ZNlBXU1ljdDZZb0FxbERjSlU2MU0tY0tqZnVpb2UwX1ZYUG9wcS1mUGl2VtIBgAFBVV95cUxQbG1BMEhhV3lvTkJRbVFZbFpzcmdueHBCYjQ3YmhoOFVLbkpiTHlrZjF0bFhYRTAzQ0plX3FyV0hSVkFuQUd0R04yM2VRWC1fLVJwUV9ZNlBXU1ljdDZZb0FxbERjSlU2MU0tY0tqZnVpb2UwX1ZYUG9wcS1mUGl2Vg?oc=5",
-      "published": "Wed, 02 Dec 2026 22:07:00 GMT"
+      "title": "[속보]뉴욕증시 혼조 마감…다우 하락에도 나스닥 0.34% 상승 - CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kZFp0MzhvOWdDUWVnbjZ1aGV6VW5Za1lGa1dGZDlEWFZFRFJZNmxGZmVJZW5pSlA2TnJIUDMwSmc3RUladUJsS2lNZnBfTVM0ZkZaWnY4V3JMcU9YU0ZoTk96OGpldTVP?oc=5",
+      "published": "Thu, 03 Dec 2026 21:52:00 GMT"
     },
     {
-      "title": "미국증시 '혼조'...반도체주 약세 속 다우지수 '홀로 상승' - 초이스경제",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HSWJGZkd0bjZ4dU9LbWthQndXdzExcXpETjJmb2pTaXFtRWUtX25USjBQSHA3RVBMdVpIQmxSdEJnenlwOWxGNUVWMGp1eEVGSV96UF9oVjFlS2dleHRmdHNpLTljeUlXSHFYTWNwVFDSAXNBVV95cUxPbkoydjNyajlQdkc1alYxZ1pyd2d6VlN1dFZwMnJzd1NuVUFPLTctQVF2UXJDRldEdklrVHVHaWZIYlVlQTNySFB1YzRiZ053LTM5VnBTZkhpVFV0SWV4alMtcGx6dG1OMmNaWnBxTWFuV1Fr?oc=5",
-      "published": "Wed, 02 Dec 2026 23:10:20 GMT"
+      "title": "AI 불안 나스닥 선물 2.3% 급락…美 금리 인상 촉각 - 더페어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NOThhUnVMYTQzNUtuMElFaGoyTzlRMVRJNkdCeTc0M1ZEbjRQMjR0THZ4RVppeDR3ZW9EVVhvdnpYdE1ZamlSeFZ1LTk1YlJvX0VqUWdwclFqb1NmRjd3TFNkakM3a1VSRFlMWTFBOWnSAXRBVV95cUxNVkRkSEFJWHpiZE1menhGVGliSGhianhuZGYyY1pkWERJZnN5ZzZTc3ptSTRkbnhpOXB2TFZ1WS1jUnpIVVpkMlpPLWc3QXdKdHJfTzRSOGZKMldSY3BHa1Buclh4cTVIaWs0cUVCVFJzVzFpOQ?oc=5",
+      "published": "Fri, 04 Dec 2026 07:17:03 GMT"
     },
     {
-      "title": "뉴욕증시, AI주 약세에 혼조…다우 7거래일 연속 상승 - 진일보 | 전남일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kTGpMMV83dWNBMHpSU3hZbW9hazBLX1BYNlhqRmp6UlYzVThsTm1WakktU0lEdkFHZzNsdDllU1lkNHRhUzhLSXhtWmpHa2oyNjVGVkx6QmgwTFU3MF82SHhDV2tNQ3hDam4zSk5Faw?oc=5",
-      "published": "Wed, 02 Dec 2026 22:22:55 GMT"
+      "title": "뉴욕증시, AI 보안 충격에 혼조…반도체주 강세 - 스페셜경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IRUwxQjF1b0dsSXhuTC1yTlJqb1FFMjIzTWt6VDBPS1F3S1VMUUc3aGNWemZFQ0ZaZ3VKblZVODBvcVdOYXR6OGlEYUhnaldnMFlEOWFSOG5pckVnUzRFNU1HSU9aMzB5U0pwNw?oc=5",
+      "published": "Thu, 03 Dec 2026 23:51:24 GMT"
     },
     {
-      "title": "[숏폼뉴스] 2026년 11월 주요 시장과 상품의 변동률 - 기호일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ibGlfd3dJUFNnSV9BN0podFVsZlVGOWNFYVFJYUxnQnJHeWR3OGxNVUdNQ0FFbFVvZ2NRa1Blc2s2Nk9xai1RVGFSZVdSRGpWXzF0UlQ2dlVsSlh4QWVnSF9ZbTVwWW9MMi1sdWxEaw?oc=5",
-      "published": "Thu, 03 Dec 2026 00:10:02 GMT"
+      "title": "뉴욕증시, AI 보안 위협 경계감 속 혼조 마감…보안주·필라델피아반도체 급등 - nbn 시사경제",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCTDlSSWN5Y1o4YmNnVHJ6TDJYRU5pbXdwZnlyamxUOE5YWktQbWdCM1ZBdHRHeXBlUkpVNko5b2RYSi1oT2tkMnYxcnRQck5XOVh3aGgyQ09pVG5Dc2JLbEZMM1BMemMxeXc?oc=5",
+      "published": "Fri, 04 Dec 2026 00:22:05 GMT"
     },
     {
-      "title": "[한입시황] 다우 7일 연속 상승한 이유? - 머니네버슬립",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TUEhIZGJJX1BtRjFwZW92a3NqT0xKc29rZk9ZSmF1bU1Qa1FvTDUyS19rTm5oZHRiMW05QTRfdkpMSS1zUFh1RzZFRWpLOUVtZDNicW1nSnpMaHpyNlNqOGZ0SFFGd0gzRm5GRzF4QXVLLVHSAXdBVV95cUxPNy1MWUNqM2tsV1RaNUdlaEcxWXZfMjFzSWlFZEpqWUxBRk56MGhsdHR4Z1FuNkYyZ0pMZWNzOC1fb3UtQl9RLWFlRGxWOXJ6clNtSXpxa2J4ZzlsWXZmY3hnLXRFMnVVNlVXS2c2VXBlTEZNWU5pbw?oc=5",
-      "published": "Wed, 02 Dec 2026 22:20:26 GMT"
+      "title": "미국증시 장중..마이크론·AMD·앤트로픽·사이버보안주 '껑충' - 초이스경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wdFRvaUxWSGdpQzQydU9EYklremdkbHdINTBqaVB0dmdzb2lLQm5fVmZCQXgteU5sY3kwbXRERDJaSHhtT0lPNklZaVRVVDgxT0xWWHVCYm1CYnFtVXFWRnpBdDRjYWc4czFqWXgtZXZHWFXSAXNBVV95cUxNcHRUb2lMVkhnaUM0MnVPRGJJa3pnZGx3SDUwamlQdHZnc29pS0JuX1ZmQkF4LXlObGN5MG10REQyWkh4bU9JTzZJWWlUVVQ4MU9MVlh1QmJtQmJxbVVxVkZ6QXQ0Y2FnOHMxall4LWV2R1hV?oc=5",
+      "published": "Thu, 03 Dec 2026 19:56:32 GMT"
     },
     {
-      "title": "[뉴욕증시] 대중국 반도체 규제 우려에 기술주 약세…나스닥 0.45%↓ - 신아일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14c2ZZOXVJOG82Z1ZKM242WUQ2U1QxdVR4OWhRT0x6VHpGb2J1SFM2enJyZ3c4UV9PZ2p3aUtIN1RRTU1BQ05od3V3TkhUWjJmS0ZLOHNjUHdXZXVWQXB5VmpGM05hZTR2dGpReHFHRWk?oc=5",
-      "published": "Wed, 02 Dec 2026 23:08:35 GMT"
+      "title": "뉴욕증시 혼조…비트코인 급락에도 나스닥 상승 전환 - 더페어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03eS0temJQa1IwUFRVYVlvbXZXczJfWmtZN3J1cjBVY2t6M0xrdUNDbkdNSWRVTzBpa2YtZzY1Z19hcUlmemRmenpYNTNpSmplUmxOZTVhTmZIN2ppX3VCZGp3YWc4ZDFaVTR0eTROT1Y?oc=5",
+      "published": "Thu, 03 Dec 2026 16:39:14 GMT"
     },
     {
-      "title": "월가는 혼조세로 마감했으며, 엔비디아 주가가 나스닥에 하락 압력을 가했다. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb2ZRZHNoTXJuNlQ1dm5ZdGk1ZlBJOE11YXBQUmtGUWRJeUUtZlVWN2pEOXNyczU0WDdVTHRCZy1mbzdSZGpYc211SmlXZnlJY1d0SFA2bnJWNE56aEFfdWtESDREMUkwVEVmenhEVUhOS0lEWE1xM1NsbVBGX1pTaDI1OWhZZDB3WnlYSEljVWI1M1otSnN1TWJiV2p0X0dC?oc=5",
-      "published": "Thu, 03 Dec 2026 02:11:12 GMT"
-    },
-    {
-      "title": "엔비디아 ‘중국 우회 반입’ 쇼크에 나스닥 하락…다우 7거래일 연속 상승 - 직썰",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lb0NyVmItN1pxSG9ZMm9YdDAtTXlrZ203SDR4RzlMd1lGaFlBX1plVmVFQk56YTFCOFNFMzltNDMybE5XR0dtc1VJZFJEVkRlZkR3TndaQllQR2Z3M2J1N0MxV2lxYUpuN09RRtIBbEFVX3lxTE5lb0NyVmItN1pxSG9ZMm9YdDAtTXlrZ203SDR4RzlMd1lGaFlBX1plVmVFQk56YTFCOFNFMzltNDMybE5XR0dtc1VJZFJEVkRlZkR3TndaQllQR2Z3M2J1N0MxV2lxYUpuN09RRg?oc=5",
-      "published": "Wed, 02 Dec 2026 22:33:55 GMT"
-    },
-    {
-      "title": "[글로벌 마켓뷰] 엔비디아發 AI주 제동에 나스닥 등 뉴욕증시 혼조…다우 7거래일째 상승 - https://www.moneystorm.kr/",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45UHVXcTBnVE5Vb21XaW9RUDk0ZnNQekh0N0J2WC1fNmFPUktMendhVnpCdU04T3lydjZRSko2MGZ5MUk5eTA2a2ZJbXpOdzJaTTFaQjgzMXRJTDhtaTcyRjFSclNNZUlibnc?oc=5",
-      "published": "Wed, 02 Dec 2026 21:51:55 GMT"
+      "title": "[시험대에 오른 AI 랠리①] 기술보다 먼저 성숙한 주식 시장 | - 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yWUw3MFJZaWpwc1hyNlNQUHZaaDllVHI1Z25wTHRHZUJuQWh4dXpmb0NielBuUHljMHJIcmc2Q0w0ckVZX1F2MGtLdHpaZDUzTTd6NDVhUHpYSndqbnRuOWtjRmV0TEVucXIwNklHeDdSdEFH?oc=5",
+      "published": "Fri, 04 Dec 2026 03:09:08 GMT"
     }
   ],
   "source": "Google News RSS"
