@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-04T11:10:15+00:00",
+  "updated_at_utc": "2026-12-05T03:43:53+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 498,
@@ -12,68 +12,66 @@
     50,
     200
   ],
-  "total_matches": 100,
+  "total_matches": 128,
   "results": [
     {
-      "ticker": "CRWD",
-      "close": 271.62,
-      "date": "2026-12-03",
-      "ma": 50,
-      "ma_value": 244.263,
-      "day_change_pct": 13.53,
-      "distance_pct": 11.2,
-      "ma_periods": [
-        50
-      ]
-    },
-    {
-      "ticker": "CSCO",
-      "close": 109.06,
-      "date": "2026-12-03",
-      "ma": 50,
-      "ma_value": 104.61,
-      "day_change_pct": 7.51,
-      "distance_pct": 4.25,
-      "ma_periods": [
-        50,
-        200
-      ]
-    },
-    {
-      "ticker": "AKAM",
-      "close": 101.44,
-      "date": "2026-12-03",
-      "ma": 50,
-      "ma_value": 94.629,
-      "day_change_pct": 6.81,
-      "distance_pct": 7.2,
-      "ma_periods": [
-        50
-      ]
-    },
-    {
-      "ticker": "LDOS",
-      "close": 140.83,
-      "date": "2026-12-03",
-      "ma": 200,
-      "ma_value": 134.329,
-      "day_change_pct": 6.71,
-      "distance_pct": 4.84,
-      "ma_periods": [
-        200,
-        20
-      ]
-    },
-    {
-      "ticker": "ACN",
-      "close": 249.7,
-      "date": "2026-12-03",
+      "ticker": "ULTA",
+      "close": 673.89,
+      "date": "2026-12-04",
       "ma": 20,
-      "ma_value": 241.747,
-      "day_change_pct": 6.06,
-      "distance_pct": 3.29,
+      "ma_value": 646.82,
+      "day_change_pct": 5.88,
+      "distance_pct": 4.19,
       "ma_periods": [
         20
+      ]
+    },
+    {
+      "ticker": "COO",
+      "close": 61.06,
+      "date": "2026-12-04",
+      "ma": 50,
+      "ma_value": 59.402,
+      "day_change_pct": 5.68,
+      "distance_pct": 2.79,
+      "ma_periods": [
+        50
+      ]
+    },
+    {
+      "ticker": "SBAC",
+      "close": 181.7,
+      "date": "2026-12-04",
+      "ma": 50,
+      "ma_value": 177.689,
+      "day_change_pct": 4.58,
+      "distance_pct": 2.26,
+      "ma_periods": [
+        50
+      ]
+    },
+    {
+      "ticker": "KR",
+      "close": 70.3,
+      "date": "2026-12-04",
+      "ma": 20,
+      "ma_value": 68.696,
+      "day_change_pct": 3.76,
+      "distance_pct": 2.33,
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "ZTS",
+      "close": 81.5,
+      "date": "2026-12-04",
+      "ma": 50,
+      "ma_value": 78.421,
+      "day_change_pct": 3.7,
+      "distance_pct": 3.93,
+      "ma_periods": [
+        50
       ]
     }
   ]
