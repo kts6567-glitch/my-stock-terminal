@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-06T03:23:11+00:00",
+  "updated_at_utc": "2026-12-09T06:57:14+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
-  "scanned_count": 498,
+  "scanned_count": 500,
   "source": "Yahoo Finance via unofficial yfinance; data may be delayed or unavailable",
   "price_basis": "adjusted daily close",
   "rule": "previous close within -3% to +1.5% of previous MA, latest close above latest MA and up on day",
@@ -12,66 +12,67 @@
     50,
     200
   ],
-  "total_matches": 128,
+  "total_matches": 91,
   "results": [
     {
-      "ticker": "ULTA",
-      "close": 673.89,
-      "date": "2026-12-04",
+      "ticker": "APP",
+      "close": 433.38,
+      "date": "2026-12-08",
       "ma": 20,
-      "ma_value": 646.82,
-      "day_change_pct": 5.88,
-      "distance_pct": 4.19,
+      "ma_value": 396.923,
+      "day_change_pct": 11.4,
+      "distance_pct": 9.18,
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "COO",
-      "close": 61.06,
-      "date": "2026-12-04",
-      "ma": 50,
-      "ma_value": 59.402,
-      "day_change_pct": 5.68,
-      "distance_pct": 2.79,
-      "ma_periods": [
-        50
-      ]
-    },
-    {
-      "ticker": "SBAC",
-      "close": 181.7,
-      "date": "2026-12-04",
-      "ma": 50,
-      "ma_value": 177.689,
-      "day_change_pct": 4.58,
-      "distance_pct": 2.26,
-      "ma_periods": [
-        50
-      ]
-    },
-    {
-      "ticker": "KR",
-      "close": 70.3,
-      "date": "2026-12-04",
+      "ticker": "CMCSA",
+      "close": 27.31,
+      "date": "2026-12-08",
       "ma": 20,
-      "ma_value": 68.696,
-      "day_change_pct": 3.76,
-      "distance_pct": 2.33,
+      "ma_value": 25.281,
+      "day_change_pct": 8.55,
+      "distance_pct": 8.03,
+      "ma_periods": [
+        20,
+        200
+      ]
+    },
+    {
+      "ticker": "DDOG",
+      "close": 188.88,
+      "date": "2026-12-08",
+      "ma": 20,
+      "ma_value": 175.155,
+      "day_change_pct": 8.15,
+      "distance_pct": 7.84,
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "ZTS",
-      "close": 81.5,
-      "date": "2026-12-04",
-      "ma": 50,
-      "ma_value": 78.421,
-      "day_change_pct": 3.7,
-      "distance_pct": 3.93,
+      "ticker": "HPE",
+      "close": 47.18,
+      "date": "2026-12-08",
+      "ma": 200,
+      "ma_value": 43.837,
+      "day_change_pct": 7.3,
+      "distance_pct": 7.63,
       "ma_periods": [
-        50
+        200
+      ]
+    },
+    {
+      "ticker": "BR",
+      "close": 196.54,
+      "date": "2026-12-08",
+      "ma": 20,
+      "ma_value": 186.632,
+      "day_change_pct": 5.24,
+      "distance_pct": 5.31,
+      "ma_periods": [
+        20
       ]
     }
   ]

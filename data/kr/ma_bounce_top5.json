@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-06T03:25:20+00:00",
+  "updated_at_utc": "2026-12-09T06:59:32+00:00",
   "universe": "한국 대표종목 표본 (코스피·코스닥 전수 아님)",
   "universe_count": 78,
   "scanned_count": 77,
@@ -8,16 +8,69 @@
   "price_basis": "수정 종가",
   "results": [
     {
-      "ticker": "086790.KS",
-      "close": 124000.0,
-      "date": "2026-12-04",
+      "ticker": "012330.KS",
+      "close": 376500.0,
+      "date": "2026-12-09",
       "ma": 20,
-      "ma_value": 121430.0,
-      "day_change_pct": 1.72,
-      "distance_pct": 2.12,
-      "company": "하나금융지주",
+      "ma_value": 346000.0,
+      "day_change_pct": 9.13,
+      "distance_pct": 8.82,
+      "company": "현대모비스",
       "ma_periods": [
         20,
+        50
+      ]
+    },
+    {
+      "ticker": "207940.KS",
+      "close": 1430000.0,
+      "date": "2026-12-09",
+      "ma": 20,
+      "ma_value": 1356050.0,
+      "day_change_pct": 4.84,
+      "distance_pct": 5.45,
+      "company": "삼성바이오로직스",
+      "ma_periods": [
+        20,
+        50
+      ]
+    },
+    {
+      "ticker": "145020.KQ",
+      "close": 210500.0,
+      "date": "2026-12-09",
+      "ma": 20,
+      "ma_value": 202555.0,
+      "day_change_pct": 4.21,
+      "distance_pct": 3.92,
+      "company": "휴젤",
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "272210.KS",
+      "close": 67000.0,
+      "date": "2026-12-09",
+      "ma": 50,
+      "ma_value": 63667.0,
+      "day_change_pct": 3.72,
+      "distance_pct": 5.24,
+      "company": "한화시스템",
+      "ma_periods": [
+        50
+      ]
+    },
+    {
+      "ticker": "128940.KS",
+      "close": 462000.0,
+      "date": "2026-12-09",
+      "ma": 50,
+      "ma_value": 447510.0,
+      "day_change_pct": 3.12,
+      "distance_pct": 3.24,
+      "company": "한미약품",
+      "ma_periods": [
         50,
         200
       ]
