@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-09T06:57:14+00:00",
+  "updated_at_utc": "2026-12-10T10:37:18+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -12,65 +12,65 @@
     50,
     200
   ],
-  "total_matches": 91,
+  "total_matches": 109,
   "results": [
     {
-      "ticker": "APP",
-      "close": 433.38,
-      "date": "2026-12-08",
+      "ticker": "SNPS",
+      "close": 457.33,
+      "date": "2026-12-09",
       "ma": 20,
-      "ma_value": 396.923,
-      "day_change_pct": 11.4,
-      "distance_pct": 9.18,
+      "ma_value": 429.251,
+      "day_change_pct": 8.94,
+      "distance_pct": 6.54,
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "CMCSA",
-      "close": 27.31,
-      "date": "2026-12-08",
-      "ma": 20,
-      "ma_value": 25.281,
-      "day_change_pct": 8.55,
-      "distance_pct": 8.03,
-      "ma_periods": [
-        20,
-        200
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "close": 188.88,
-      "date": "2026-12-08",
-      "ma": 20,
-      "ma_value": 175.155,
-      "day_change_pct": 8.15,
-      "distance_pct": 7.84,
-      "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "HPE",
-      "close": 47.18,
-      "date": "2026-12-08",
+      "ticker": "TDG",
+      "close": 1277.99,
+      "date": "2026-12-09",
       "ma": 200,
-      "ma_value": 43.837,
-      "day_change_pct": 7.3,
-      "distance_pct": 7.63,
+      "ma_value": 1204.12,
+      "day_change_pct": 5.8,
+      "distance_pct": 6.13,
       "ma_periods": [
         200
       ]
     },
     {
-      "ticker": "BR",
-      "close": 196.54,
-      "date": "2026-12-08",
+      "ticker": "WDC",
+      "close": 315.12,
+      "date": "2026-12-09",
       "ma": 20,
-      "ma_value": 186.632,
-      "day_change_pct": 5.24,
-      "distance_pct": 5.31,
+      "ma_value": 300.184,
+      "day_change_pct": 5.56,
+      "distance_pct": 4.98,
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "NCLH",
+      "close": 19.07,
+      "date": "2026-12-09",
+      "ma": 200,
+      "ma_value": 18.084,
+      "day_change_pct": 5.07,
+      "distance_pct": 5.45,
+      "ma_periods": [
+        200,
+        20
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "close": 153.88,
+      "date": "2026-12-09",
+      "ma": 20,
+      "ma_value": 147.572,
+      "day_change_pct": 4.83,
+      "distance_pct": 4.27,
       "ma_periods": [
         20
       ]
