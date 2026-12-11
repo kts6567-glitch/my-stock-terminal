@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-10T10:37:18+00:00",
+  "updated_at_utc": "2026-12-11T11:40:51+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -9,6 +9,42 @@
   "threshold_pct": -3,
   "window": 20,
   "std_multiplier": 2,
-  "total_matches": 0,
-  "results": []
+  "total_matches": 5,
+  "results": [
+    {
+      "ticker": "PFG",
+      "close": 98.11,
+      "date": "2026-12-10",
+      "lower": 102.17,
+      "breach_pct": -3.97
+    },
+    {
+      "ticker": "PRU",
+      "close": 109.08,
+      "date": "2026-12-10",
+      "lower": 113.566,
+      "breach_pct": -3.95
+    },
+    {
+      "ticker": "LUV",
+      "close": 40.94,
+      "date": "2026-12-10",
+      "lower": 42.453,
+      "breach_pct": -3.56
+    },
+    {
+      "ticker": "MET",
+      "close": 91.56,
+      "date": "2026-12-10",
+      "lower": 94.726,
+      "breach_pct": -3.34
+    },
+    {
+      "ticker": "SWK",
+      "close": 100.16,
+      "date": "2026-12-10",
+      "lower": 103.474,
+      "breach_pct": -3.2
+    }
+  ]
 }

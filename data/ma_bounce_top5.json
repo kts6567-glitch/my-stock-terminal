@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-10T10:37:18+00:00",
+  "updated_at_utc": "2026-12-11T11:40:51+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -12,65 +12,65 @@
     50,
     200
   ],
-  "total_matches": 109,
+  "total_matches": 13,
   "results": [
     {
-      "ticker": "SNPS",
-      "close": 457.33,
-      "date": "2026-12-09",
-      "ma": 20,
-      "ma_value": 429.251,
-      "day_change_pct": 8.94,
-      "distance_pct": 6.54,
-      "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "TDG",
-      "close": 1277.99,
-      "date": "2026-12-09",
+      "ticker": "CPRT",
+      "close": 31.95,
+      "date": "2026-12-10",
       "ma": 200,
-      "ma_value": 1204.12,
-      "day_change_pct": 5.8,
-      "distance_pct": 6.13,
-      "ma_periods": [
-        200
-      ]
-    },
-    {
-      "ticker": "WDC",
-      "close": 315.12,
-      "date": "2026-12-09",
-      "ma": 20,
-      "ma_value": 300.184,
-      "day_change_pct": 5.56,
-      "distance_pct": 4.98,
-      "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "NCLH",
-      "close": 19.07,
-      "date": "2026-12-09",
-      "ma": 200,
-      "ma_value": 18.084,
-      "day_change_pct": 5.07,
-      "distance_pct": 5.45,
+      "ma_value": 31.255,
+      "day_change_pct": 4.48,
+      "distance_pct": 2.22,
       "ma_periods": [
         200,
         20
       ]
     },
     {
-      "ticker": "MRVL",
-      "close": 153.88,
-      "date": "2026-12-09",
+      "ticker": "AZO",
+      "close": 3162.05,
+      "date": "2026-12-10",
+      "ma": 50,
+      "ma_value": 3148.034,
+      "day_change_pct": 2.65,
+      "distance_pct": 0.45,
+      "ma_periods": [
+        50
+      ]
+    },
+    {
+      "ticker": "TSN",
+      "close": 63.29,
+      "date": "2026-12-10",
       "ma": 20,
-      "ma_value": 147.572,
-      "day_change_pct": 4.83,
-      "distance_pct": 4.27,
+      "ma_value": 62.659,
+      "day_change_pct": 1.09,
+      "distance_pct": 1.01,
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "MCK",
+      "close": 1081.65,
+      "date": "2026-12-10",
+      "ma": 20,
+      "ma_value": 1074.279,
+      "day_change_pct": 0.77,
+      "distance_pct": 0.69,
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "LHX",
+      "close": 265.06,
+      "date": "2026-12-10",
+      "ma": 20,
+      "ma_value": 262.429,
+      "day_change_pct": 0.59,
+      "distance_pct": 1.0,
       "ma_periods": [
         20
       ]

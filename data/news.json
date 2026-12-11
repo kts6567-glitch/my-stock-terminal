@@ -1,6 +1,82 @@
 {
-  "status": "error",
-  "updated_at_utc": "2026-12-10T10:39:26+00:00",
-  "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%AF%B8%EA%B5%AD+%EC%A6%9D%EC%8B%9C+%EB%82%98%EC%8A%A4%EB%8B%A5+S%26P500+when%3A1d&hl=ko&gl=KR&ceid=KR:ko",
-  "items": []
+  "status": "ok",
+  "updated_at_utc": "2026-12-11T11:42:38+00:00",
+  "items": [
+    {
+      "title": "S&P500 7,000선 시험대…나스닥 선물 추가 하락에 미국 셧다운 시한까지 - CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCeklybEZ3MU9PdWFwMngzTzBxX3Q4QnJRVm5fcXlBRzY2MF9VdFl4WlBLYWcyMEZ3OEE5SU9MUG51LTh0THp4ZlJodFMydUpUV0J2cTQzYUJSMHFJSUQzQl9zelJYZ0Uy?oc=5",
+      "published": "Fri, 11 Dec 2026 05:31:37 GMT"
+    },
+    {
+      "title": "[서울데이터랩] 미 뉴욕증시 급락 마감…다우 3.13%↓·나스닥 3.03%↓ - 서울신문",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVmlPa2k1WVBFb05oR21XZExmNEhUbEtEbGVrX0s1c20xZTF3TUtvYjVTVmxmbmJGeFlncHdoZnJ0b3BzbzBnZE10Tl9YUlI3REl4NWJHSTRseVg2Q1RON0JjeHd6Ym40OWRSVUVHdw?oc=5",
+      "published": "Thu, 10 Dec 2026 21:29:14 GMT"
+    },
+    {
+      "title": "[미장 브리핑] 뉴욕증시, 다우 3%대 급락... S&P 500 긴축 우려 속 하락 - 센머니",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51ZTdaNERPSXJrdEZhM3Rqdm5LMkc5TlpaN09uM0pxWDVZYmhoY3pnS0pVSnpubk5qTUxyN1RRb1lvWVVJd05SczlxLWp6Ni1hNWRVMS1YYmpvLWNSSGtqbXhvMXVBb1V3azduMA?oc=5",
+      "published": "Fri, 11 Dec 2026 00:10:54 GMT"
+    },
+    {
+      "title": "뉴욕증시, AI 자금난·추가 긴축 우려에 급락…다우 3.13%↓ - 산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YVzJiZHd5cmlCd0lKaVE1ZUFyZXRUTkJHbGctcnlvc1JXbEltNU9nUXVyd0RxRnljMzc1LUhvQnFKbU9FR3BwZDlkRUZhOG8ybDR3R21yWE5wOUJJUmdoeUZEWGhvdHByNVVjbmlHZUrSAXRBVV95cUxQLTlud1hCV25zajBxdDh6YTRQWXZhSlZicHdoN2NiUFl2eG41dzlfQzR5dU45WXB1aXVrUjRld3Utdkl2WWVkck8waEluSHpHTGc4ai1aVlhpcGkwSlpVZnNfMGxtTjhac2Y0bnQ2Z3BHalRHQg?oc=5",
+      "published": "Thu, 10 Dec 2026 23:01:51 GMT"
+    },
+    {
+      "title": "AI 인프라 투자 우려에 아시아 증시 반도체-기술주 동반 급락세 - 베이비타임즈",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiNzRkcThEWmlLdWt3MW0wUFY3TVdhQkZxVWlyRTc5V1BTWmtxRmtsMU9nT0VWQTVBQ195RHFUSFdWVEo5cEtLVWh2Z2ZWWGtUcnhrS1hyMG1ZXzkydS0waXJRc3A2RmpPc2FhMA?oc=5",
+      "published": "Fri, 11 Dec 2026 05:42:54 GMT"
+    },
+    {
+      "title": "엔스케일 공사 중단 소식에 AI 관련주 급락...금리 부담까지 겹쳐 - 중기이코노미",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkelNqelFWdDFlQTVQdTNzTGlkQzFfWE52QWFhYXg0WkZQenp2NUI3ZDdDMGFfcllMMGtXYmhKLUFvOTdvZmJQeHhVWHZBWnFjb2RYOE5wMTBrck1CdHROQ3NmU0Y1dUpucXc?oc=5",
+      "published": "Fri, 11 Dec 2026 04:39:26 GMT"
+    },
+    {
+      "title": "뉴욕증시, 추가 긴축·AI 투자 우려에 급락…다우 3.1% ↓ - 더팩트",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHNzhfTmNHN0MzQmRsVk90ZXZrQl9LM20ycUo5cE9HblFRNVRybUVFNWZzVG1yMlFpSE40bnlCU2x0VHFqcGdsOHNTeVFxQUFtRzQ5NGFVY9IBUkFVX3lxTE9ZQ2s5Z1oySVcxTEx3VE8tRlA5T2wtWm9nOUdJR2xiSHQ3akdaRFhDU2lOUUF4YWxkajBrV2NYNDlJWExHQmswcVVJRmZIaXNHOUE?oc=5",
+      "published": "Thu, 10 Dec 2026 22:14:09 GMT"
+    },
+    {
+      "title": "뉴욕증시, 물가 부담·AI 투자 우려에 동반 약세…다우·나스닥·S&P500 하락 출발 - 제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0dEJxanNmM29EaS02bnFZZlBScERxTXFFc3E0VS1oaXpqVU9vNm0wRzNOaWM3dHR4eDkyUVVZOWJXYjVpaUtLQkQyYktUVUZuUUtQcVdZSUV5Y205eTRpMEk1YThyZ3c?oc=5",
+      "published": "Thu, 10 Dec 2026 14:59:46 GMT"
+    },
+    {
+      "title": "뉴욕증시, AI 투자 경고음…연준 긴축에 동반 급락 - 스페셜경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pVFVQM3dITi1QZ1ZBNUphUEtNTlczY1lMRUpnSGdKcy1OaEM2djZ2cW1HSTg0Z3F4STJpS3JNMkNlQW9XRWNCZ2FwcWdFOUF6THVBczhYOGdXTWtyT3BOdVJpWmRuYnBkVXRjYw?oc=5",
+      "published": "Thu, 10 Dec 2026 23:51:03 GMT"
+    },
+    {
+      "title": "뉴욕증시 3대 지수 3% 안팎 급락…고금리·AI 투자 불안에 투매 확산 - 프리진뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42SkE4TUhHOXpSNzZYSnJfOVRmNktxMlZ1Z2NwdzdoZ0xraWpubHA2Q1NuWUYtUWxHYUFuQWQ3VHoxVEZybTRWcGl6TEQ3UnVEZ2pUUGRXVkZUajFlYTBuUUl6aXZuZk5zNlR6ODNEZw?oc=5",
+      "published": "Thu, 10 Dec 2026 23:31:02 GMT"
+    },
+    {
+      "title": "S&P500만 사면 될까…\"美 투자도 성장·배당 나눠 담아야\" - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UMlRXMGlfZENGU0ktV2xYOXhWWTdMMWZ1S3ZFWTZZRFRWSEFBZi1JUkxFblpGaU1yOGxMYzZJOGZ6bV9wMTFTUXVacG01WVhIOFBhLXVreXhfd0pnYTdabkY5SmpVNjNfWlAxNExIYmhNRG8wVlhXRtIBeEFVX3lxTE1UMlRXMGlfZENGU0ktV2xYOXhWWTdMMWZ1S3ZFWTZZRFRWSEFBZi1JUkxFblpGaU1yOGxMYzZJOGZ6bV9wMTFTUXVacG01WVhIOFBhLXVreXhfd0pnYTdabkY5SmpVNjNfWlAxNExIYmhNRG8wVlhXRg?oc=5",
+      "published": "Thu, 10 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "title": "미국증시 마감 1시간 前...4대지수 & 엔비디아·AI주·게임주 '추락' - 초이스경제",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44T1lrTk03UmRCb1BkTk1LSW5zdllsVGFDbmdCY2VjLVRrWG9jMlh0U24yTTE4TmZudVYwNGxjNldpeGtmSDFGWEphVlFZRzg0YWtHTVdWMklENlZzaTFGWU8xNUlldEFScU1PWWp0UdIBc0FVX3lxTE44c19YS2xRenk4aG52NjRvUzVvdHM0TUhnMFY0UjZFLWZJdGpaaUxZVGtvZl9fRm1PZHQ2S0VzbXF6OFF3WDdacW5IaDllSnE5UEVGT1k0RlMtY19oT1hIS3pXRm1pVGNUZ25pc1NPNUxYcEk?oc=5",
+      "published": "Thu, 10 Dec 2026 20:42:23 GMT"
+    },
+    {
+      "title": "[오늘 증시 전망] 코스피 5,350선 회복했지만 뉴욕증시 급락…11일 외국인 수급·반도체주 시험대 - 업코리아",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95R2tNb0xZWnIyN1hDSzNtMVRIN0twVDN6MkkxNWdKN1BQSXptMWxKc1F2dUxsbWNMaTFmZVpmSFl3UGhEMklxdG5xQ2w1a0ZyQUQ3U1BoSFlGX2l5RFNWaFNETzJHTTVkVlFiR3pn?oc=5",
+      "published": "Thu, 10 Dec 2026 22:00:05 GMT"
+    },
+    {
+      "title": "나스닥 ETF 3% 하락에 TQQQ도 급락…삼성전자·SK하이닉스 영향은? - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tUjJOUHdfb283UGdoUUlXNHIySkEtWXc5enROTmlDR3BZVlUtY1pSQ29TS0hWa0VFd052Z0FzZ01id3JuODJwaWhZYmZBUmFNd3VkbUZ1QWUtS1lNNl9abDRBRHA5eTRVVnhGQUNKNzJ6Tl9GdHV30gF3QVVfeXFMT21SMk5Qd19vbzdQZ2hRSVc0cjJKQS1Zdzl6dE5OaUNHcFlWVS1jWlJDb1NLSFZrRUV3TnZnQXNnTWJ3cm44MnBpaFliZkFSYU13dWRtRnVBZS1LWU02X1psNEFEcDl5NFVWeEZBQ0o3MnpOX0Z0dXc?oc=5",
+      "published": "Thu, 10 Dec 2026 20:19:50 GMT"
+    },
+    {
+      "title": "미국 증시, 연준 금리 인상에도 보합권 마감… 2027년 말 금리 전망은 4.6% - 패트론타임스",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByazA2cHZXYURrQnY4NTJzX1lNWnpaNkxXN2RvWWRlSnhRc2NQdHpWdFhtVGxFMkRJc1JFNFZCLUlDNUo1cy1RNENFRFlOTUFnMXZZ?oc=5",
+      "published": "Thu, 10 Dec 2026 20:48:49 GMT"
+    }
+  ],
+  "source": "Google News RSS"
 }
