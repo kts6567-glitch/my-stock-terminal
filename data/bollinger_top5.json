@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-11T11:40:51+00:00",
+  "updated_at_utc": "2026-12-12T11:55:33+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -9,42 +9,42 @@
   "threshold_pct": -3,
   "window": 20,
   "std_multiplier": 2,
-  "total_matches": 5,
+  "total_matches": 7,
   "results": [
     {
       "ticker": "PFG",
-      "close": 98.11,
-      "date": "2026-12-10",
-      "lower": 102.17,
-      "breach_pct": -3.97
+      "close": 89.64,
+      "date": "2026-12-11",
+      "lower": 97.21,
+      "breach_pct": -7.79
+    },
+    {
+      "ticker": "HAL",
+      "close": 27.82,
+      "date": "2026-12-11",
+      "lower": 29.118,
+      "breach_pct": -4.46
+    },
+    {
+      "ticker": "APA",
+      "close": 39.98,
+      "date": "2026-12-11",
+      "lower": 41.795,
+      "breach_pct": -4.34
     },
     {
       "ticker": "PRU",
-      "close": 109.08,
-      "date": "2026-12-10",
-      "lower": 113.566,
-      "breach_pct": -3.95
+      "close": 105.94,
+      "date": "2026-12-11",
+      "lower": 110.447,
+      "breach_pct": -4.08
     },
     {
-      "ticker": "LUV",
-      "close": 40.94,
-      "date": "2026-12-10",
-      "lower": 42.453,
-      "breach_pct": -3.56
-    },
-    {
-      "ticker": "MET",
-      "close": 91.56,
-      "date": "2026-12-10",
-      "lower": 94.726,
-      "breach_pct": -3.34
-    },
-    {
-      "ticker": "SWK",
-      "close": 100.16,
-      "date": "2026-12-10",
-      "lower": 103.474,
-      "breach_pct": -3.2
+      "ticker": "HBAN",
+      "close": 12.64,
+      "date": "2026-12-11",
+      "lower": 13.174,
+      "breach_pct": -4.05
     }
   ]
 }

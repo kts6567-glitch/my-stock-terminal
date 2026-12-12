@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-11T11:40:51+00:00",
+  "updated_at_utc": "2026-12-12T11:55:33+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -12,67 +12,66 @@
     50,
     200
   ],
-  "total_matches": 13,
+  "total_matches": 88,
   "results": [
     {
-      "ticker": "CPRT",
-      "close": 31.95,
-      "date": "2026-12-10",
-      "ma": 200,
-      "ma_value": 31.255,
-      "day_change_pct": 4.48,
-      "distance_pct": 2.22,
+      "ticker": "AVGO",
+      "close": 350.8,
+      "date": "2026-12-11",
+      "ma": 20,
+      "ma_value": 326.741,
+      "day_change_pct": 8.72,
+      "distance_pct": 7.36,
       "ma_periods": [
-        200,
         20
       ]
     },
     {
-      "ticker": "AZO",
-      "close": 3162.05,
-      "date": "2026-12-10",
+      "ticker": "COHR",
+      "close": 255.83,
+      "date": "2026-12-11",
       "ma": 50,
-      "ma_value": 3148.034,
-      "day_change_pct": 2.65,
-      "distance_pct": 0.45,
+      "ma_value": 239.72,
+      "day_change_pct": 6.96,
+      "distance_pct": 6.72,
       "ma_periods": [
         50
       ]
     },
     {
-      "ticker": "TSN",
-      "close": 63.29,
-      "date": "2026-12-10",
+      "ticker": "DAL",
+      "close": 85.58,
+      "date": "2026-12-11",
+      "ma": 50,
+      "ma_value": 82.617,
+      "day_change_pct": 6.76,
+      "distance_pct": 3.59,
+      "ma_periods": [
+        50
+      ]
+    },
+    {
+      "ticker": "MU",
+      "close": 756.75,
+      "date": "2026-12-11",
       "ma": 20,
-      "ma_value": 62.659,
-      "day_change_pct": 1.09,
-      "distance_pct": 1.01,
+      "ma_value": 698.213,
+      "day_change_pct": 6.62,
+      "distance_pct": 8.38,
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "MCK",
-      "close": 1081.65,
-      "date": "2026-12-10",
-      "ma": 20,
-      "ma_value": 1074.279,
-      "day_change_pct": 0.77,
-      "distance_pct": 0.69,
+      "ticker": "META",
+      "close": 687.34,
+      "date": "2026-12-11",
+      "ma": 50,
+      "ma_value": 654.501,
+      "day_change_pct": 5.85,
+      "distance_pct": 5.02,
       "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "LHX",
-      "close": 265.06,
-      "date": "2026-12-10",
-      "ma": 20,
-      "ma_value": 262.429,
-      "day_change_pct": 0.59,
-      "distance_pct": 1.0,
-      "ma_periods": [
-        20
+        50
       ]
     }
   ]
