@@ -1,10 +1,76 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-13T09:46:16+00:00",
+  "updated_at_utc": "2026-12-16T09:58:20+00:00",
   "universe": "한국 대표종목 표본 (코스피·코스닥 전수 아님)",
   "universe_count": 78,
   "scanned_count": 77,
   "source": "Yahoo Finance 비공식 일봉",
   "price_basis": "수정 종가",
-  "results": []
+  "results": [
+    {
+      "ticker": "042700.KS",
+      "close": 171300.0,
+      "date": "2026-12-16",
+      "ma": 20,
+      "ma_value": 165265.0,
+      "day_change_pct": 5.16,
+      "distance_pct": 3.65,
+      "company": "한미반도체",
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "103590.KS",
+      "close": 63100.0,
+      "date": "2026-12-16",
+      "ma": 50,
+      "ma_value": 59228.0,
+      "day_change_pct": 4.82,
+      "distance_pct": 6.54,
+      "company": "일진전기",
+      "ma_periods": [
+        50
+      ]
+    },
+    {
+      "ticker": "240810.KQ",
+      "close": 71200.0,
+      "date": "2026-12-16",
+      "ma": 20,
+      "ma_value": 70460.0,
+      "day_change_pct": 3.49,
+      "distance_pct": 1.05,
+      "company": "원익IPS",
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "373220.KS",
+      "close": 359500.0,
+      "date": "2026-12-16",
+      "ma": 50,
+      "ma_value": 348780.0,
+      "day_change_pct": 3.16,
+      "distance_pct": 3.07,
+      "company": "LG에너지솔루션",
+      "ma_periods": [
+        50
+      ]
+    },
+    {
+      "ticker": "247540.KQ",
+      "close": 97800.0,
+      "date": "2026-12-16",
+      "ma": 50,
+      "ma_value": 95168.0,
+      "day_change_pct": 1.98,
+      "distance_pct": 2.77,
+      "company": "에코프로비엠",
+      "ma_periods": [
+        50
+      ]
+    }
+  ]
 }

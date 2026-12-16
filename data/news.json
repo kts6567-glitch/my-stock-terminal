@@ -1,6 +1,82 @@
 {
-  "status": "error",
-  "updated_at_utc": "2026-12-13T09:46:17+00:00",
-  "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%AF%B8%EA%B5%AD+%EC%A6%9D%EC%8B%9C+%EB%82%98%EC%8A%A4%EB%8B%A5+S%26P500+when%3A1d&hl=ko&gl=KR&ceid=KR:ko",
-  "items": []
+  "status": "ok",
+  "updated_at_utc": "2026-12-16T09:58:21+00:00",
+  "items": [
+    {
+      "title": "AI 투자심리에 찬물 끼얹은 엔스케일 쇼크 - 네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OT25rOEVJMFhqbTZzMzUxMVRmRnlaUzFDUjJZX21NVXpNRTdXbXR2cm9tZGxkMUpoR0dJNGhwTzlFSC1HSERpRG9nTTc0Z0o1clV2QldFUHU?oc=5",
+      "published": "Wed, 16 Dec 2026 02:11:07 GMT"
+    },
+    {
+      "title": "BofA \"나스닥, 고점 대비 30% 하락해도 이상하지 않아\" - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzRVNlckV0Yk1WZ096Ymktd2RxQk9BcVd5U05fMFJrNURrTmdBT2FaODBVZVFmUG5NblcwYWZnTXIwbjhPeXZ6OF9sTnZvaFpXQkEtNWhMcDhTV1hkWEk2N2tDZWVaVGM0c3Z0NDA2QzloQQ?oc=5",
+      "published": "Wed, 16 Dec 2026 00:17:00 GMT"
+    },
+    {
+      "title": "AI·근원PPI 불안 속...미국증시 '하락', 다우·S&P500 '뚝' - 초이스경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kOGdOUmN1SnRQMGhVeEVTU0VUSVp6QnRXTUJYTnkwaGxOeEU1bkE0NGRFa2RfU3RoWWF3Q0dXN3NyUmxrekZVWm1YbXB5S0k5UmFOdko2R3hzRk9ySldoTkhFUUtwb1ZZRjV1OU1nY1nSAXNBVV95cUxQVDlIdGxVVEd5d3l5S3QyVDIxX0ZCMVB5YklZd3g5bUJYdDZGbHBxb0NPWEJHUW1NZ0lEb2ZsRjZxbGN4Vk1xUVAyMFR6WGFReUY4STlaQU1ubGt3bnMxZ00ybVBfSGhCand1U3k2ZUEzdDFZ?oc=5",
+      "published": "Tue, 15 Dec 2026 22:55:14 GMT"
+    },
+    {
+      "title": "“국장은 안됩니다” 증권사 속내였나…미국 ETF 줄줄이 출시 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zRWJ0dXNFNk54YmlOczdDaXd5elB0MWZYajFWZ0oxaWhITE04cTM5anJ2c1p5WkRMU3FmUFFiVnJXMWlGSS1yd0VZbjVPWmJ1UWc?oc=5",
+      "published": "Tue, 15 Dec 2026 21:03:13 GMT"
+    },
+    {
+      "title": "뉴욕증시, 추가 긴축·AI 투자 우려에 일제히 하락…다우 1.62% 급락 - 산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtdUxXekQ5SHBnZ2FyclkxZFZ4WHN6cUdQZGs4cmpFSXVjS0tabDF2WGlVVEJLdXVZY3dWdm02b2kwNF8xSjhMRDh6STJFT1VWUnJhOHlSXzdjb2FMYmljZC02Y0xQSzlnUUI5M2VWR1XSAXRBVV95cUxPMFkwLVhOYWY0NG1yTU9hcHpOUzlXYzhuUm8yUzh1MGFTTzE0OE9td3lXaldmR0E4eG1hUm16N1loOFB3bU9kWmVaZUJ3Wl9NUVlSLUdpMl9zbUM3akRkMkFkYzVFal91ZFZsV1JkbmhJbXVFNA?oc=5",
+      "published": "Tue, 15 Dec 2026 23:10:14 GMT"
+    },
+    {
+      "title": "다우·나스닥 지수, 올해 상승분 다 토해냈다…연말 증시 급랭 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CSE9YOGZJeGN4X0NtMFVtWnpyRHhReHlldjVYaDVZemtTVVp3bW9rY0gyY01EaDBka2tOV1dzUGdXVzJWSDFUSGJuTGlCTG1mY2dXcUZ2a0JuTjZQQ3libNIBeEFVX3lxTE9lSWRBWjZ4cUl0WmR5UzRwMXhfc1hDMmh1Yi1wbW43VWJMUGtjXzh6QkwwRmpWcXZOT3gxc0ItWkFTS3dtU0t2R1FLRGNPWHExemtnbW90ZFVtMUF2eE1PLVF2aG9Wd2x1NmZCZUVGVVg1bExyVzRUMQ?oc=5",
+      "published": "Wed, 16 Dec 2026 00:45:36 GMT"
+    },
+    {
+      "title": "美 긴축 공포에 엔비디아 반토막…코스피 5000 붕괴 - 엠에스투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IS3gxU0JmUjFFRFhNUkhBZHM3RUZ3U3dKVmdHOVJhQ3ByMENhZlRjQk5YaFp0OExLOXhxZ1ByZ3pqNlQwT2pCTjNpMXlqVmhLV3FHR1hGcGJrVVQ2ZHY0ZENVWjdCWFN0MEI4atIBcEFVX3lxTE5IelA1d3lqaXVNNGtpbW1uTV82U1lPZUl4cnVReXdZRDhXbE5GT1hpaFdpcUJjeFp3MW4zT2hIa3FCZFBmajZjNGpKZU5IVnVEVWw1LTE2WUUtSkpjbjhqR0tjd0JaaGRDeGlJbWJUcGQ?oc=5",
+      "published": "Wed, 16 Dec 2026 00:27:00 GMT"
+    },
+    {
+      "title": "[뉴욕증시] 엔비디아 52주 최저…다우지수 연초 대비 하락 - 자본시장뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PV0lCbnZxaGZSSFZIZWFSbHdVTXUweGZDR1ZHS1JucUJvUmVOWVpOalpZNDV0UFdJV19nYlVCbWdRU1UzeXBtMzFFdDJVbzBYaDByd3BlTDNJY1QxcU1wdmFXZlk1a3Jy?oc=5",
+      "published": "Tue, 15 Dec 2026 23:57:13 GMT"
+    },
+    {
+      "title": "[속보]뉴욕증시 3대 지수 일제히 하락…다우 786포인트 급락, 나스닥 23,100선 마감 - CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxLTRWN0J5UHVUU2xYa1g1Vk5qVm1VOVEwcDhkeE91SWRVS1B1NmE3Vzl2TjJqNFRfMFJibG1OUnVjMk9WYmlfTVBxbXJLbzZWMS1ndFQ5U2tTelVENDVFWjhwVEZKMFNR?oc=5",
+      "published": "Tue, 15 Dec 2026 21:35:28 GMT"
+    },
+    {
+      "title": "[서울데이터랩]미 증시 일제히 하락 마감…다우 1.62% 급락·S＆P500 1.30% 내려 - 서울신문",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuXzZlZGI4bnVjaEswTjZPVDJVMWxfV2kyVGxyY05jclRYbXY2b2FUTEE2dVlialBiN1dlaWJUNnF5eW1fMUc0X3JURF9ETC1sUmh6WHlQQlpYc0xoc1hFUnU4N2lhdFZ1Q1NDaEdMbXRqdWVhZzlkdThrMloxQQ?oc=5",
+      "published": "Tue, 15 Dec 2026 21:11:41 GMT"
+    },
+    {
+      "title": "뉴욕증시, AI 수익성 불안에 하락…다우 5거래일째 ↓ - 스페셜경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51MkRwSElONXJSN2dMOUNGdE9XUGpRRmFnNnB0eGpwWnZOVGctUjQ0OUNDdkM0WU43WVRtVS1MR29rNHpYZXc0OEpfZDdZdGpLQUpxSjJEcnpuZENoUGhyUDlPZTlOVkNwenFqdA?oc=5",
+      "published": "Tue, 15 Dec 2026 23:51:40 GMT"
+    },
+    {
+      "title": "오라클 호실적·엔비디아 ‘1년 외상’에 웃은 미 선물 [12/15 G브닝]｜Global Money Club - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwUElsY0FnSmYwMW02eTFNbEs3aTlFZ0dhTENOc3l3bGh0cXFHemdxMUc2bDFVNTllTWYzWVZHTzRuQU4tblluNkpiZXJ0Y29fdFJFU1U1TDI3akU?oc=5",
+      "published": "Tue, 15 Dec 2026 11:36:00 GMT"
+    },
+    {
+      "title": "미국 ETF 시장서 반도체 레버리지·나스닥 상품 거래 집중…한국 ETF는 2.64% 하락 - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SbzZCSGRfMWZqSWZGU3JNdTZsZTlSTHFZVEhTWFdBZHBKX3YyY0tnajlOS1NrNXpMenZFZVRRanYzT3RtMW1PRHBZTTlRemlWMDlzU1pXQ3BDR2hrV2dXc1NYM19mZDQteXdaZm1UQnVCTknSAXdBVV95cUxORlFXNFktMGNQRFYtM2toMUMtaldUUm55TUtjdmtibE9UeXpiOTRxd2gta1NOWWp3Y0VBbUVfV1JTNDNkYlBUaVJkWUJuZkhiaUx6UWt5MXpwX09zSFNWRDd1eWpSRnZPNmF6aUJOYTUyaGkzckFxQQ?oc=5",
+      "published": "Tue, 15 Dec 2026 19:50:53 GMT"
+    },
+    {
+      "title": "美나스닥100 '데드크로스'…기술주 추가 하락 경고등 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jbGsyVXExbTlrRm5rNFN0cm51OTNpX2V3SExTbWYyd0JON2NZVmdCNzUzVW9WU0c0dW1mSURNUnNSaWRxV0pXU1ZKRDFLZ3g4ZGdlMHZBcDFBeGp0RFpRR9IBeEFVX3lxTFBZeF94cHRnV05sUlpES0lBM010SGNwR2I1LURDS1dlX3N1NFJxeXRGQW9ObjJhWEItd2NZWWZZWFk0NXZwamU3VWlqcGN4WGlTMG1maXo4MkFXbnd3R3paUTlHWnY4VENmR1A3UFJWbDBIbmtDOVc3ZA?oc=5",
+      "published": "Wed, 16 Dec 2026 01:14:17 GMT"
+    },
+    {
+      "title": "미국증시 마감 67분 前..오라클 '껑충', 엔비디아 '뚝', 반도체주 '혼조' - 초이스경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YWmwtaXJzQ2lFS2F1Z3BodWJwR3JqU21raUxtOU1DcDByTmZxWi1naG92Mjl0el9hNTlrLUl0U2l2TUx4Sll0dlFKTDVPNTlKLXFLV1YxSjROM3owQkw5ZV9EcG9IeFRPeHpRYTNwejbSAXNBVV95cUxQeE1FSHVEVFRUaW1CeEtmRWlvVHVPbGxHSE1KZXEwcG1YY3lVaHJ2UlQ1SnAtQThkcjI4MjBuNWpuWXBCZjhtV0tNbUlJM1N4ekljdzA0c2lkN2lMajFxcnljV01td1RmbmoybGY2aVQ0RXJz?oc=5",
+      "published": "Tue, 15 Dec 2026 20:22:33 GMT"
+    }
+  ],
+  "source": "Google News RSS"
 }
