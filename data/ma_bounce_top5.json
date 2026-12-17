@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-16T09:55:43+00:00",
+  "updated_at_utc": "2026-12-17T02:40:21+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -12,68 +12,68 @@
     50,
     200
   ],
-  "total_matches": 48,
+  "total_matches": 82,
   "results": [
     {
-      "ticker": "PCG",
-      "close": 14.43,
-      "date": "2026-12-14",
-      "ma": 50,
-      "ma_value": 13.494,
-      "day_change_pct": 6.18,
-      "distance_pct": 6.94,
+      "ticker": "JBL",
+      "close": 287.42,
+      "date": "2026-12-16",
+      "ma": 20,
+      "ma_value": 242.581,
+      "day_change_pct": 20.99,
+      "distance_pct": 18.48,
       "ma_periods": [
-        50
+        20
       ]
     },
     {
-      "ticker": "INCY",
-      "close": 123.46,
-      "date": "2026-12-14",
+      "ticker": "STX",
+      "close": 567.56,
+      "date": "2026-12-16",
       "ma": 20,
-      "ma_value": 118.913,
-      "day_change_pct": 5.9,
-      "distance_pct": 3.82,
+      "ma_value": 525.886,
+      "day_change_pct": 11.14,
+      "distance_pct": 7.92,
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "MPWR",
+      "close": 1382.66,
+      "date": "2026-12-16",
+      "ma": 20,
+      "ma_value": 1310.495,
+      "day_change_pct": 7.99,
+      "distance_pct": 5.51,
       "ma_periods": [
         20,
         50
       ]
     },
     {
-      "ticker": "SNPS",
-      "close": 453.55,
-      "date": "2026-12-14",
-      "ma": 200,
-      "ma_value": 440.416,
-      "day_change_pct": 4.26,
-      "distance_pct": 2.98,
+      "ticker": "BE",
+      "close": 192.02,
+      "date": "2026-12-16",
+      "ma": 20,
+      "ma_value": 184.537,
+      "day_change_pct": 7.78,
+      "distance_pct": 4.05,
       "ma_periods": [
-        200
-      ]
-    },
-    {
-      "ticker": "PEP",
-      "close": 138.81,
-      "date": "2026-12-14",
-      "ma": 50,
-      "ma_value": 135.658,
-      "day_change_pct": 3.61,
-      "distance_pct": 2.32,
-      "ma_periods": [
-        50
-      ]
-    },
-    {
-      "ticker": "NRG",
-      "close": 99.85,
-      "date": "2026-12-14",
-      "ma": 50,
-      "ma_value": 97.138,
-      "day_change_pct": 3.18,
-      "distance_pct": 2.79,
-      "ma_periods": [
-        50,
         20
+      ]
+    },
+    {
+      "ticker": "GNRC",
+      "close": 218.45,
+      "date": "2026-12-16",
+      "ma": 20,
+      "ma_value": 212.913,
+      "day_change_pct": 6.52,
+      "distance_pct": 2.6,
+      "ma_periods": [
+        20,
+        50
       ]
     }
   ]

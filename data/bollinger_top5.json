@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-16T09:55:43+00:00",
+  "updated_at_utc": "2026-12-17T02:40:21+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -9,28 +9,14 @@
   "threshold_pct": -3,
   "window": 20,
   "std_multiplier": 2,
-  "total_matches": 3,
+  "total_matches": 1,
   "results": [
     {
-      "ticker": "HAL",
-      "close": 26.79,
-      "date": "2026-12-14",
-      "lower": 28.218,
-      "breach_pct": -5.06
-    },
-    {
-      "ticker": "AFL",
-      "close": 112.19,
-      "date": "2026-12-14",
-      "lower": 116.76,
-      "breach_pct": -3.91
-    },
-    {
-      "ticker": "BMY",
-      "close": 54.87,
-      "date": "2026-12-14",
-      "lower": 56.789,
-      "breach_pct": -3.38
+      "ticker": "PFE",
+      "close": 25.5,
+      "date": "2026-12-16",
+      "lower": 26.406,
+      "breach_pct": -3.43
     }
   ]
 }
