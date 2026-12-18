@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-17T02:42:09+00:00",
+  "updated_at_utc": "2026-12-18T01:40:46+00:00",
   "universe": "한국 대표종목 표본 (코스피·코스닥 전수 아님)",
   "universe_count": 78,
   "scanned_count": 77,
@@ -8,68 +8,68 @@
   "price_basis": "수정 종가",
   "results": [
     {
-      "ticker": "240810.KQ",
-      "close": 76800.0,
-      "date": "2026-12-17",
+      "ticker": "329180.KS",
+      "close": 278000.0,
+      "date": "2026-12-18",
       "ma": 20,
-      "ma_value": 70465.0,
-      "day_change_pct": 7.87,
-      "distance_pct": 8.99,
-      "company": "원익IPS",
+      "ma_value": 258025.0,
+      "day_change_pct": 7.34,
+      "distance_pct": 7.74,
+      "company": "HD현대중공업",
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "039030.KQ",
-      "close": 311500.0,
-      "date": "2026-12-17",
+      "ticker": "010140.KS",
+      "close": 16100.0,
+      "date": "2026-12-18",
       "ma": 20,
-      "ma_value": 301600.0,
-      "day_change_pct": 4.53,
-      "distance_pct": 3.28,
-      "company": "이오테크닉스",
+      "ma_value": 15388.5,
+      "day_change_pct": 4.82,
+      "distance_pct": 4.62,
+      "company": "삼성중공업",
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "042660.KS",
+      "close": 53900.0,
+      "date": "2026-12-18",
+      "ma": 50,
+      "ma_value": 51458.0,
+      "day_change_pct": 4.46,
+      "distance_pct": 4.75,
+      "company": "한화오션",
+      "ma_periods": [
+        50
+      ]
+    },
+    {
+      "ticker": "196170.KQ",
+      "close": 184400.0,
+      "date": "2026-12-18",
+      "ma": 20,
+      "ma_value": 179985.0,
+      "day_change_pct": 3.71,
+      "distance_pct": 2.45,
+      "company": "알테오젠",
       "ma_periods": [
         20
       ]
     },
     {
       "ticker": "000660.KS",
-      "close": 1227000.0,
-      "date": "2026-12-17",
-      "ma": 20,
-      "ma_value": 1186934.747,
-      "day_change_pct": 4.34,
-      "distance_pct": 3.38,
+      "close": 1248000.0,
+      "date": "2026-12-18",
+      "ma": 50,
+      "ma_value": 1238254.166,
+      "day_change_pct": 1.96,
+      "distance_pct": 0.79,
       "company": "SK하이닉스",
       "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "138040.KS",
-      "close": 123300.0,
-      "date": "2026-12-17",
-      "ma": 200,
-      "ma_value": 118809.0,
-      "day_change_pct": 3.53,
-      "distance_pct": 3.78,
-      "company": "메리츠금융지주",
-      "ma_periods": [
-        200
-      ]
-    },
-    {
-      "ticker": "128940.KS",
-      "close": 463500.0,
-      "date": "2026-12-17",
-      "ma": 200,
-      "ma_value": 456174.253,
-      "day_change_pct": 3.0,
-      "distance_pct": 1.61,
-      "company": "한미약품",
-      "ma_periods": [
-        200
+        50
       ]
     }
   ]
