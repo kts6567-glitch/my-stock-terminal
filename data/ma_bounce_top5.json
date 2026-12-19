@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-18T01:38:32+00:00",
+  "updated_at_utc": "2026-12-19T01:29:56+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -12,68 +12,66 @@
     50,
     200
   ],
-  "total_matches": 82,
+  "total_matches": 152,
   "results": [
     {
-      "ticker": "JBL",
-      "close": 287.42,
-      "date": "2026-12-16",
+      "ticker": "AMD",
+      "close": 507.18,
+      "date": "2026-12-17",
+      "ma": 200,
+      "ma_value": 450.78,
+      "day_change_pct": 11.6,
+      "distance_pct": 12.51,
+      "ma_periods": [
+        200
+      ]
+    },
+    {
+      "ticker": "SMCI",
+      "close": 25.44,
+      "date": "2026-12-17",
       "ma": 20,
-      "ma_value": 242.581,
-      "day_change_pct": 20.99,
-      "distance_pct": 18.48,
+      "ma_value": 23.459,
+      "day_change_pct": 10.42,
+      "distance_pct": 8.45,
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "STX",
-      "close": 567.56,
-      "date": "2026-12-16",
-      "ma": 20,
-      "ma_value": 525.886,
-      "day_change_pct": 11.14,
-      "distance_pct": 7.92,
+      "ticker": "MRNA",
+      "close": 242.05,
+      "date": "2026-12-17",
+      "ma": 50,
+      "ma_value": 228.533,
+      "day_change_pct": 9.61,
+      "distance_pct": 5.91,
       "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "close": 1382.66,
-      "date": "2026-12-16",
-      "ma": 20,
-      "ma_value": 1310.495,
-      "day_change_pct": 7.99,
-      "distance_pct": 5.51,
-      "ma_periods": [
-        20,
         50
       ]
     },
     {
-      "ticker": "BE",
-      "close": 192.02,
-      "date": "2026-12-16",
+      "ticker": "ON",
+      "close": 70.8,
+      "date": "2026-12-17",
       "ma": 20,
-      "ma_value": 184.537,
-      "day_change_pct": 7.78,
-      "distance_pct": 4.05,
+      "ma_value": 65.255,
+      "day_change_pct": 9.51,
+      "distance_pct": 8.5,
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "GNRC",
-      "close": 218.45,
-      "date": "2026-12-16",
+      "ticker": "DELL",
+      "close": 349.76,
+      "date": "2026-12-17",
       "ma": 20,
-      "ma_value": 212.913,
-      "day_change_pct": 6.52,
-      "distance_pct": 2.6,
+      "ma_value": 326.749,
+      "day_change_pct": 8.39,
+      "distance_pct": 7.04,
       "ma_periods": [
-        20,
-        50
+        20
       ]
     }
   ]

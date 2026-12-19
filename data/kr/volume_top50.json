@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-18T01:40:46+00:00",
+  "updated_at_utc": "2026-12-19T01:32:05+00:00",
   "universe": "한국 대표종목 표본 (코스피·코스닥 전수 아님)",
   "universe_count": 78,
   "scanned_count": 77,
@@ -10,498 +10,507 @@
   "results": [
     {
       "ticker": "005930.KS",
-      "close": 179300.0,
+      "close": 178100.0,
       "date": "2026-12-18",
-      "volume": 4802219,
-      "volume_1w": 75048047,
-      "volume_1m": 360497694,
+      "volume": 19108020,
+      "volume_1w": 89353848,
+      "volume_1m": 374803495,
       "company": "삼성전자"
     },
     {
       "ticker": "018880.KS",
-      "close": 3670.0,
+      "close": 3640.0,
       "date": "2026-12-18",
-      "volume": 3388163,
-      "volume_1w": 10818833,
-      "volume_1m": 89187928,
+      "volume": 5902208,
+      "volume_1w": 13332878,
+      "volume_1m": 91701973,
       "company": "한온시스템"
     },
     {
       "ticker": "010140.KS",
-      "close": 16100.0,
+      "close": 15920.0,
       "date": "2026-12-18",
-      "volume": 2249207,
-      "volume_1w": 11530554,
-      "volume_1m": 72810380,
+      "volume": 5243757,
+      "volume_1w": 14525104,
+      "volume_1m": 75804930,
       "company": "삼성중공업"
     },
     {
       "ticker": "000660.KS",
-      "close": 1248000.0,
+      "close": 1225000.0,
       "date": "2026-12-18",
-      "volume": 1182605,
-      "volume_1w": 13200446,
-      "volume_1m": 74641666,
+      "volume": 3786235,
+      "volume_1w": 15804076,
+      "volume_1m": 77245296,
       "company": "SK하이닉스"
     },
     {
       "ticker": "034020.KS",
-      "close": 51800.0,
+      "close": 50400.0,
       "date": "2026-12-18",
-      "volume": 1175591,
-      "volume_1w": 7510252,
-      "volume_1m": 47995257,
+      "volume": 3623244,
+      "volume_1w": 9957905,
+      "volume_1m": 50442910,
       "company": "두산에너빌리티"
     },
     {
       "ticker": "015760.KS",
-      "close": 26550.0,
+      "close": 26150.0,
       "date": "2026-12-18",
-      "volume": 583240,
-      "volume_1w": 7850454,
-      "volume_1m": 34119461,
+      "volume": 2244328,
+      "volume_1w": 9511542,
+      "volume_1m": 35780549,
       "company": "한국전력"
     },
     {
       "ticker": "035720.KS",
-      "close": 29300.0,
+      "close": 29250.0,
       "date": "2026-12-18",
-      "volume": 567070,
-      "volume_1w": 8377034,
-      "volume_1m": 29330879,
+      "volume": 2066766,
+      "volume_1w": 9876730,
+      "volume_1m": 30830575,
       "company": "카카오"
     },
     {
-      "ticker": "403870.KQ",
-      "close": 44100.0,
-      "date": "2026-12-18",
-      "volume": 477992,
-      "volume_1w": 4184270,
-      "volume_1m": 36141585,
-      "company": "HPSP"
-    },
-    {
-      "ticker": "042660.KS",
-      "close": 53900.0,
-      "date": "2026-12-18",
-      "volume": 454918,
-      "volume_1w": 2641708,
-      "volume_1m": 17383291,
-      "company": "한화오션"
-    },
-    {
-      "ticker": "036930.KQ",
-      "close": 155300.0,
-      "date": "2026-12-18",
-      "volume": 447755,
-      "volume_1w": 4068348,
-      "volume_1m": 27427985,
-      "company": "주성엔지니어링"
-    },
-    {
-      "ticker": "012330.KS",
-      "close": 413000.0,
-      "date": "2026-12-18",
-      "volume": 364181,
-      "volume_1w": 1805286,
-      "volume_1m": 7062221,
-      "company": "현대모비스"
-    },
-    {
-      "ticker": "001440.KS",
-      "close": 20650.0,
-      "date": "2026-12-18",
-      "volume": 353421,
-      "volume_1w": 4524683,
-      "volume_1m": 53306502,
-      "company": "대한전선"
-    },
-    {
       "ticker": "086790.KS",
-      "close": 109400.0,
+      "close": 109600.0,
       "date": "2026-12-18",
-      "volume": 343685,
-      "volume_1w": 6098150,
-      "volume_1m": 19410821,
+      "volume": 1854866,
+      "volume_1w": 7609331,
+      "volume_1m": 20922002,
       "company": "하나금융지주"
-    },
-    {
-      "ticker": "240810.KQ",
-      "close": 77500.0,
-      "date": "2026-12-18",
-      "volume": 294664,
-      "volume_1w": 2899855,
-      "volume_1m": 14481439,
-      "company": "원익IPS"
-    },
-    {
-      "ticker": "009150.KS",
-      "close": 998000.0,
-      "date": "2026-12-18",
-      "volume": 263966,
-      "volume_1w": 2203515,
-      "volume_1m": 16872248,
-      "company": "삼성전기"
     },
     {
       "ticker": "316140.KS",
       "close": 28950.0,
       "date": "2026-12-18",
-      "volume": 255781,
-      "volume_1w": 10888101,
-      "volume_1m": 41055033,
+      "volume": 1774735,
+      "volume_1w": 12407055,
+      "volume_1m": 42573987,
       "company": "우리금융지주"
     },
     {
-      "ticker": "105560.KS",
-      "close": 137900.0,
-      "date": "2026-12-18",
-      "volume": 235134,
-      "volume_1w": 5291919,
-      "volume_1m": 20050582,
-      "company": "KB금융"
-    },
-    {
-      "ticker": "204320.KS",
-      "close": 41750.0,
-      "date": "2026-12-18",
-      "volume": 230282,
-      "volume_1w": 1685756,
-      "volume_1m": 7259353,
-      "company": "HL만도"
-    },
-    {
-      "ticker": "141080.KQ",
-      "close": 69500.0,
-      "date": "2026-12-18",
-      "volume": 222471,
-      "volume_1w": 2064138,
-      "volume_1m": 7095149,
-      "company": "리가켐바이오"
-    },
-    {
-      "ticker": "263750.KQ",
-      "close": 29050.0,
-      "date": "2026-12-18",
-      "volume": 165724,
-      "volume_1w": 2312411,
-      "volume_1m": 7304213,
-      "company": "펄어비스"
-    },
-    {
-      "ticker": "329180.KS",
-      "close": 278000.0,
-      "date": "2026-12-18",
-      "volume": 163511,
-      "volume_1w": 738811,
-      "volume_1m": 4124755,
-      "company": "HD현대중공업"
-    },
-    {
-      "ticker": "196170.KQ",
-      "close": 184400.0,
-      "date": "2026-12-18",
-      "volume": 157217,
-      "volume_1w": 1419265,
-      "volume_1m": 9585460,
-      "company": "알테오젠"
-    },
-    {
-      "ticker": "024110.KS",
-      "close": 17760.0,
-      "date": "2026-12-18",
-      "volume": 150936,
-      "volume_1w": 6319688,
-      "volume_1m": 23545254,
-      "company": "기업은행"
-    },
-    {
-      "ticker": "005380.KS",
-      "close": 270000.0,
-      "date": "2026-12-18",
-      "volume": 149176,
-      "volume_1w": 1585149,
-      "volume_1m": 9556876,
-      "company": "현대차"
-    },
-    {
-      "ticker": "272210.KS",
-      "close": 67900.0,
-      "date": "2026-12-18",
-      "volume": 147841,
-      "volume_1w": 2132452,
-      "volume_1m": 11137407,
-      "company": "한화시스템"
-    },
-    {
-      "ticker": "010120.KS",
-      "close": 154500.0,
-      "date": "2026-12-18",
-      "volume": 147385,
-      "volume_1w": 2014880,
-      "volume_1m": 15001830,
-      "company": "LS ELECTRIC"
-    },
-    {
-      "ticker": "055550.KS",
-      "close": 82800.0,
-      "date": "2026-12-18",
-      "volume": 143525,
-      "volume_1w": 5980752,
-      "volume_1m": 21767657,
-      "company": "신한지주"
-    },
-    {
-      "ticker": "097230.KS",
-      "close": 12450.0,
-      "date": "2026-12-18",
-      "volume": 141486,
-      "volume_1w": 987784,
-      "volume_1m": 4163677,
-      "company": "HJ중공업"
-    },
-    {
-      "ticker": "000270.KS",
-      "close": 96400.0,
-      "date": "2026-12-18",
-      "volume": 138071,
-      "volume_1w": 2773644,
-      "volume_1m": 19432214,
-      "company": "기아"
-    },
-    {
       "ticker": "035420.KS",
-      "close": 150800.0,
+      "close": 150900.0,
       "date": "2026-12-18",
-      "volume": 137714,
-      "volume_1w": 3814045,
-      "volume_1m": 14812364,
+      "volume": 1300316,
+      "volume_1w": 4976647,
+      "volume_1m": 15974966,
       "company": "NAVER"
     },
     {
-      "ticker": "042700.KS",
-      "close": 180000.0,
+      "ticker": "042660.KS",
+      "close": 53000.0,
       "date": "2026-12-18",
-      "volume": 136020,
-      "volume_1w": 2344372,
-      "volume_1m": 14154218,
-      "company": "한미반도체"
+      "volume": 1254835,
+      "volume_1w": 3441625,
+      "volume_1m": 18183208,
+      "company": "한화오션"
     },
     {
-      "ticker": "086520.KQ",
-      "close": 72700.0,
+      "ticker": "403870.KQ",
+      "close": 43100.0,
       "date": "2026-12-18",
-      "volume": 124407,
-      "volume_1w": 2075102,
-      "volume_1m": 13747589,
-      "company": "에코프로"
+      "volume": 1087601,
+      "volume_1w": 4793879,
+      "volume_1m": 36751194,
+      "company": "HPSP"
     },
     {
-      "ticker": "028300.KQ",
-      "close": 27150.0,
+      "ticker": "105560.KS",
+      "close": 137500.0,
       "date": "2026-12-18",
-      "volume": 122143,
-      "volume_1w": 1340559,
-      "volume_1m": 9869802,
-      "company": "HLB"
+      "volume": 1076329,
+      "volume_1w": 6133114,
+      "volume_1m": 20891777,
+      "company": "KB금융"
     },
     {
-      "ticker": "277810.KQ",
-      "close": 542000.0,
+      "ticker": "000270.KS",
+      "close": 96300.0,
       "date": "2026-12-18",
-      "volume": 120872,
-      "volume_1w": 1171063,
-      "volume_1m": 5456346,
-      "company": "레인보우로보틱스"
+      "volume": 1054958,
+      "volume_1w": 3690531,
+      "volume_1m": 20349101,
+      "company": "기아"
     },
     {
-      "ticker": "103590.KS",
-      "close": 63300.0,
+      "ticker": "001440.KS",
+      "close": 20600.0,
       "date": "2026-12-18",
-      "volume": 120324,
-      "volume_1w": 1055046,
-      "volume_1m": 7481887,
-      "company": "일진전기"
+      "volume": 1037601,
+      "volume_1w": 5208863,
+      "volume_1m": 53990682,
+      "company": "대한전선"
     },
     {
-      "ticker": "454910.KS",
-      "close": 56300.0,
+      "ticker": "055550.KS",
+      "close": 82600.0,
       "date": "2026-12-18",
-      "volume": 107212,
-      "volume_1w": 1645226,
-      "volume_1m": 9503268,
-      "company": "두산로보틱스"
+      "volume": 961565,
+      "volume_1w": 6798792,
+      "volume_1m": 22585697,
+      "company": "신한지주"
     },
     {
-      "ticker": "064350.KS",
-      "close": 68500.0,
+      "ticker": "036930.KQ",
+      "close": 151700.0,
       "date": "2026-12-18",
-      "volume": 106602,
-      "volume_1w": 1424770,
-      "volume_1m": 8711900,
-      "company": "현대로템"
+      "volume": 917770,
+      "volume_1w": 4538363,
+      "volume_1m": 27898000,
+      "company": "주성엔지니어링"
+    },
+    {
+      "ticker": "010120.KS",
+      "close": 154900.0,
+      "date": "2026-12-18",
+      "volume": 870938,
+      "volume_1w": 2738433,
+      "volume_1m": 15725383,
+      "company": "LS ELECTRIC"
+    },
+    {
+      "ticker": "024110.KS",
+      "close": 17770.0,
+      "date": "2026-12-18",
+      "volume": 781735,
+      "volume_1w": 6950487,
+      "volume_1m": 24176053,
+      "company": "기업은행"
+    },
+    {
+      "ticker": "012330.KS",
+      "close": 412000.0,
+      "date": "2026-12-18",
+      "volume": 780636,
+      "volume_1w": 2221741,
+      "volume_1m": 7478676,
+      "company": "현대모비스"
     },
     {
       "ticker": "068270.KS",
       "close": 211500.0,
       "date": "2026-12-18",
-      "volume": 101955,
-      "volume_1w": 2068367,
-      "volume_1m": 10067709,
+      "volume": 714825,
+      "volume_1w": 2681237,
+      "volume_1m": 10680579,
       "company": "셀트리온"
     },
     {
-      "ticker": "247540.KQ",
-      "close": 100900.0,
+      "ticker": "005380.KS",
+      "close": 272500.0,
       "date": "2026-12-18",
-      "volume": 97980,
-      "volume_1w": 1334302,
-      "volume_1m": 7852833,
-      "company": "에코프로비엠"
+      "volume": 649515,
+      "volume_1w": 2085488,
+      "volume_1m": 10057215,
+      "company": "현대차"
     },
     {
-      "ticker": "108490.KQ",
-      "close": 270500.0,
+      "ticker": "009150.KS",
+      "close": 977000.0,
       "date": "2026-12-18",
-      "volume": 86513,
-      "volume_1w": 986647,
-      "volume_1m": 7194045,
-      "company": "로보티즈"
+      "volume": 617711,
+      "volume_1w": 2557260,
+      "volume_1m": 17225993,
+      "company": "삼성전기"
     },
     {
-      "ticker": "058470.KQ",
-      "close": 55600.0,
+      "ticker": "240810.KQ",
+      "close": 75600.0,
       "date": "2026-12-18",
-      "volume": 85856,
-      "volume_1w": 1627321,
-      "volume_1m": 12906922,
-      "company": "리노공업"
+      "volume": 602945,
+      "volume_1w": 3208136,
+      "volume_1m": 14789720,
+      "company": "원익IPS"
+    },
+    {
+      "ticker": "064350.KS",
+      "close": 67600.0,
+      "date": "2026-12-18",
+      "volume": 558123,
+      "volume_1w": 1876291,
+      "volume_1m": 9163421,
+      "company": "현대로템"
+    },
+    {
+      "ticker": "272210.KS",
+      "close": 67000.0,
+      "date": "2026-12-18",
+      "volume": 556820,
+      "volume_1w": 2541431,
+      "volume_1m": 11546386,
+      "company": "한화시스템"
+    },
+    {
+      "ticker": "141080.KQ",
+      "close": 67300.0,
+      "date": "2026-12-18",
+      "volume": 516142,
+      "volume_1w": 2357809,
+      "volume_1m": 7388820,
+      "company": "리가켐바이오"
+    },
+    {
+      "ticker": "329180.KS",
+      "close": 275000.0,
+      "date": "2026-12-18",
+      "volume": 485174,
+      "volume_1w": 1060474,
+      "volume_1m": 4446418,
+      "company": "HD현대중공업"
+    },
+    {
+      "ticker": "204320.KS",
+      "close": 40800.0,
+      "date": "2026-12-18",
+      "volume": 476292,
+      "volume_1w": 1931766,
+      "volume_1m": 7505363,
+      "company": "HL만도"
+    },
+    {
+      "ticker": "139130.KS",
+      "close": 14950.0,
+      "date": "2026-12-18",
+      "volume": 468707,
+      "volume_1w": 2443596,
+      "volume_1m": 9397696,
+      "company": "DGB금융지주"
+    },
+    {
+      "ticker": "028300.KQ",
+      "close": 27600.0,
+      "date": "2026-12-18",
+      "volume": 451935,
+      "volume_1w": 1670351,
+      "volume_1m": 10199594,
+      "company": "HLB"
+    },
+    {
+      "ticker": "096770.KS",
+      "close": 92000.0,
+      "date": "2026-12-18",
+      "volume": 444791,
+      "volume_1w": 2594823,
+      "volume_1m": 9857241,
+      "company": "SK이노베이션"
+    },
+    {
+      "ticker": "086520.KQ",
+      "close": 72000.0,
+      "date": "2026-12-18",
+      "volume": 435805,
+      "volume_1w": 2386500,
+      "volume_1m": 14058987,
+      "company": "에코프로"
+    },
+    {
+      "ticker": "042700.KS",
+      "close": 177800.0,
+      "date": "2026-12-18",
+      "volume": 426128,
+      "volume_1w": 2634480,
+      "volume_1m": 14444326,
+      "company": "한미반도체"
     },
     {
       "ticker": "175330.KS",
-      "close": 22950.0,
+      "close": 22900.0,
       "date": "2026-12-18",
-      "volume": 75345,
-      "volume_1w": 5574141,
-      "volume_1m": 13649217,
+      "volume": 424230,
+      "volume_1w": 5923026,
+      "volume_1m": 13998102,
       "company": "JB금융지주"
     },
     {
-      "ticker": "006400.KS",
-      "close": 474500.0,
+      "ticker": "196170.KQ",
+      "close": 182400.0,
       "date": "2026-12-18",
-      "volume": 74794,
-      "volume_1w": 1941486,
-      "volume_1m": 10563057,
+      "volume": 410514,
+      "volume_1w": 1672562,
+      "volume_1m": 9838757,
+      "company": "알테오젠"
+    },
+    {
+      "ticker": "047810.KS",
+      "close": 96400.0,
+      "date": "2026-12-18",
+      "volume": 388264,
+      "volume_1w": 1181238,
+      "volume_1m": 4833425,
+      "company": "한국항공우주"
+    },
+    {
+      "ticker": "263750.KQ",
+      "close": 29100.0,
+      "date": "2026-12-18",
+      "volume": 384313,
+      "volume_1w": 2531000,
+      "volume_1m": 7522802,
+      "company": "펄어비스"
+    },
+    {
+      "ticker": "006400.KS",
+      "close": 470000.0,
+      "date": "2026-12-18",
+      "volume": 352544,
+      "volume_1w": 2219236,
+      "volume_1m": 10840807,
       "company": "삼성SDI"
     },
     {
-      "ticker": "000990.KS",
-      "close": 79700.0,
+      "ticker": "058470.KQ",
+      "close": 54700.0,
       "date": "2026-12-18",
-      "volume": 63497,
-      "volume_1w": 1114638,
-      "volume_1m": 6732228,
+      "volume": 350331,
+      "volume_1w": 1891796,
+      "volume_1m": 13171397,
+      "company": "리노공업"
+    },
+    {
+      "ticker": "247540.KQ",
+      "close": 99200.0,
+      "date": "2026-12-18",
+      "volume": 330768,
+      "volume_1w": 1567090,
+      "volume_1m": 8085621,
+      "company": "에코프로비엠"
+    },
+    {
+      "ticker": "103590.KS",
+      "close": 62600.0,
+      "date": "2026-12-18",
+      "volume": 330116,
+      "volume_1w": 1264838,
+      "volume_1m": 7691679,
+      "company": "일진전기"
+    },
+    {
+      "ticker": "267250.KS",
+      "close": 145100.0,
+      "date": "2026-12-18",
+      "volume": 305278,
+      "volume_1w": 1286297,
+      "volume_1m": 5771784,
+      "company": "HD현대"
+    },
+    {
+      "ticker": "097230.KS",
+      "close": 11930.0,
+      "date": "2026-12-18",
+      "volume": 301839,
+      "volume_1w": 1148137,
+      "volume_1m": 4324030,
+      "company": "HJ중공업"
+    },
+    {
+      "ticker": "138040.KS",
+      "close": 126500.0,
+      "date": "2026-12-18",
+      "volume": 300521,
+      "volume_1w": 989633,
+      "volume_1m": 4536806,
+      "company": "메리츠금융지주"
+    },
+    {
+      "ticker": "373220.KS",
+      "close": 352500.0,
+      "date": "2026-12-18",
+      "volume": 290558,
+      "volume_1w": 1361366,
+      "volume_1m": 13988291,
+      "company": "LG에너지솔루션"
+    },
+    {
+      "ticker": "000990.KS",
+      "close": 78600.0,
+      "date": "2026-12-18",
+      "volume": 277410,
+      "volume_1w": 1328551,
+      "volume_1m": 6946141,
       "company": "DB하이텍"
     },
     {
       "ticker": "032830.KS",
       "close": 264500.0,
       "date": "2026-12-18",
-      "volume": 62491,
-      "volume_1w": 1023914,
-      "volume_1m": 6001099,
+      "volume": 274951,
+      "volume_1w": 1236374,
+      "volume_1m": 6213559,
       "company": "삼성생명"
     },
     {
-      "ticker": "096770.KS",
-      "close": 92300.0,
+      "ticker": "454910.KS",
+      "close": 56100.0,
       "date": "2026-12-18",
-      "volume": 61644,
-      "volume_1w": 2211676,
-      "volume_1m": 9474094,
-      "company": "SK이노베이션"
+      "volume": 263014,
+      "volume_1w": 1801028,
+      "volume_1m": 9659070,
+      "company": "두산로보틱스"
     },
     {
-      "ticker": "003670.KS",
-      "close": 182900.0,
+      "ticker": "277810.KQ",
+      "close": 527000.0,
       "date": "2026-12-18",
-      "volume": 60340,
-      "volume_1w": 1042833,
-      "volume_1m": 5578003,
-      "company": "포스코퓨처엠"
-    },
-    {
-      "ticker": "373220.KS",
-      "close": 354000.0,
-      "date": "2026-12-18",
-      "volume": 56905,
-      "volume_1w": 1127713,
-      "volume_1m": 13754638,
-      "company": "LG에너지솔루션"
-    },
-    {
-      "ticker": "352820.KS",
-      "close": 171800.0,
-      "date": "2026-12-18",
-      "volume": 52166,
-      "volume_1w": 973500,
-      "volume_1m": 4947121,
-      "company": "하이브"
-    },
-    {
-      "ticker": "139130.KS",
-      "close": 14960.0,
-      "date": "2026-12-18",
-      "volume": 50477,
-      "volume_1w": 2025366,
-      "volume_1m": 8979466,
-      "company": "DGB금융지주"
+      "volume": 262249,
+      "volume_1w": 1312440,
+      "volume_1m": 5597723,
+      "company": "레인보우로보틱스"
     },
     {
       "ticker": "071050.KS",
-      "close": 140400.0,
+      "close": 138500.0,
       "date": "2026-12-18",
-      "volume": 47899,
-      "volume_1w": 1110159,
-      "volume_1m": 5527756,
+      "volume": 245109,
+      "volume_1w": 1307369,
+      "volume_1m": 5724966,
       "company": "한국금융지주"
     },
     {
-      "ticker": "267250.KS",
-      "close": 147800.0,
+      "ticker": "051910.KS",
+      "close": 267000.0,
       "date": "2026-12-18",
-      "volume": 44156,
-      "volume_1w": 1025175,
-      "volume_1m": 5510662,
-      "company": "HD현대"
+      "volume": 196077,
+      "volume_1w": 1265280,
+      "volume_1m": 4484186,
+      "company": "LG화학"
+    },
+    {
+      "ticker": "003670.KS",
+      "close": 183300.0,
+      "date": "2026-12-18",
+      "volume": 193047,
+      "volume_1w": 1175540,
+      "volume_1m": 5710710,
+      "company": "포스코퓨처엠"
+    },
+    {
+      "ticker": "108490.KQ",
+      "close": 268000.0,
+      "date": "2026-12-18",
+      "volume": 171721,
+      "volume_1w": 1071855,
+      "volume_1m": 7279253,
+      "company": "로보티즈"
     },
     {
       "ticker": "112040.KQ",
-      "close": 15900.0,
+      "close": 16100.0,
       "date": "2026-12-18",
-      "volume": 42073,
-      "volume_1w": 1722374,
-      "volume_1m": 3859094,
+      "volume": 145521,
+      "volume_1w": 1825822,
+      "volume_1m": 3962542,
       "company": "위메이드"
     },
     {
       "ticker": "066970.KS",
-      "close": 73500.0,
+      "close": 72800.0,
       "date": "2026-12-18",
-      "volume": 33754,
-      "volume_1w": 1068314,
-      "volume_1m": 8352575,
+      "volume": 143412,
+      "volume_1w": 1177972,
+      "volume_1m": 8462233,
       "company": "엘앤에프"
-    },
-    {
-      "ticker": "051910.KS",
-      "close": 264500.0,
-      "date": "2026-12-18",
-      "volume": 27849,
-      "volume_1w": 1097052,
-      "volume_1m": 4315958,
-      "company": "LG화학"
     }
   ]
 }

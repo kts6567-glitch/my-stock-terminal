@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-18T01:38:32+00:00",
+  "updated_at_utc": "2026-12-19T01:29:56+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -9,14 +9,6 @@
   "threshold_pct": -3,
   "window": 20,
   "std_multiplier": 2,
-  "total_matches": 1,
-  "results": [
-    {
-      "ticker": "PFE",
-      "close": 25.5,
-      "date": "2026-12-16",
-      "lower": 26.406,
-      "breach_pct": -3.43
-    }
-  ]
+  "total_matches": 0,
+  "results": []
 }
