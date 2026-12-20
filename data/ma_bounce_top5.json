@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-19T01:29:56+00:00",
+  "updated_at_utc": "2026-12-20T01:17:59+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -12,66 +12,66 @@
     50,
     200
   ],
-  "total_matches": 152,
+  "total_matches": 169,
   "results": [
     {
-      "ticker": "AMD",
-      "close": 507.18,
-      "date": "2026-12-17",
+      "ticker": "NCLH",
+      "close": 19.51,
+      "date": "2026-12-18",
+      "ma": 20,
+      "ma_value": 18.12,
+      "day_change_pct": 6.96,
+      "distance_pct": 7.67,
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "AKAM",
+      "close": 119.17,
+      "date": "2026-12-18",
       "ma": 200,
-      "ma_value": 450.78,
-      "day_change_pct": 11.6,
-      "distance_pct": 12.51,
+      "ma_value": 112.037,
+      "day_change_pct": 6.0,
+      "distance_pct": 6.37,
       "ma_periods": [
         200
       ]
     },
     {
-      "ticker": "SMCI",
-      "close": 25.44,
-      "date": "2026-12-17",
+      "ticker": "DRI",
+      "close": 245.37,
+      "date": "2026-12-18",
       "ma": 20,
-      "ma_value": 23.459,
-      "day_change_pct": 10.42,
-      "distance_pct": 8.45,
+      "ma_value": 237.179,
+      "day_change_pct": 5.99,
+      "distance_pct": 3.45,
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "MRNA",
-      "close": 242.05,
-      "date": "2026-12-17",
+      "ticker": "RCL",
+      "close": 325.23,
+      "date": "2026-12-18",
       "ma": 50,
-      "ma_value": 228.533,
-      "day_change_pct": 9.61,
-      "distance_pct": 5.91,
+      "ma_value": 310.451,
+      "day_change_pct": 5.91,
+      "distance_pct": 4.76,
       "ma_periods": [
         50
       ]
     },
     {
-      "ticker": "ON",
-      "close": 70.8,
-      "date": "2026-12-17",
-      "ma": 20,
-      "ma_value": 65.255,
-      "day_change_pct": 9.51,
-      "distance_pct": 8.5,
+      "ticker": "CRWD",
+      "close": 255.14,
+      "date": "2026-12-18",
+      "ma": 50,
+      "ma_value": 239.427,
+      "day_change_pct": 5.82,
+      "distance_pct": 6.56,
       "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "DELL",
-      "close": 349.76,
-      "date": "2026-12-17",
-      "ma": 20,
-      "ma_value": 326.749,
-      "day_change_pct": 8.39,
-      "distance_pct": 7.04,
-      "ma_periods": [
-        20
+        50
       ]
     }
   ]
