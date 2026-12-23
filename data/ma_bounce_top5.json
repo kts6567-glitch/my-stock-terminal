@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-20T01:17:59+00:00",
+  "updated_at_utc": "2026-12-23T02:43:13+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -12,66 +12,68 @@
     50,
     200
   ],
-  "total_matches": 169,
+  "total_matches": 113,
   "results": [
     {
-      "ticker": "NCLH",
-      "close": 19.51,
-      "date": "2026-12-18",
+      "ticker": "F",
+      "close": 12.5,
+      "date": "2026-12-21",
+      "ma": 50,
+      "ma_value": 11.876,
+      "day_change_pct": 5.4,
+      "distance_pct": 5.25,
+      "ma_periods": [
+        50,
+        20
+      ]
+    },
+    {
+      "ticker": "FOXA",
+      "close": 71.76,
+      "date": "2026-12-21",
       "ma": 20,
-      "ma_value": 18.12,
-      "day_change_pct": 6.96,
-      "distance_pct": 7.67,
+      "ma_value": 68.38,
+      "day_change_pct": 4.88,
+      "distance_pct": 4.94,
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "AKAM",
-      "close": 119.17,
-      "date": "2026-12-18",
-      "ma": 200,
-      "ma_value": 112.037,
-      "day_change_pct": 6.0,
-      "distance_pct": 6.37,
-      "ma_periods": [
-        200
-      ]
-    },
-    {
-      "ticker": "DRI",
-      "close": 245.37,
-      "date": "2026-12-18",
+      "ticker": "FOX",
+      "close": 64.13,
+      "date": "2026-12-21",
       "ma": 20,
-      "ma_value": 237.179,
-      "day_change_pct": 5.99,
-      "distance_pct": 3.45,
+      "ma_value": 61.212,
+      "day_change_pct": 4.87,
+      "distance_pct": 4.77,
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "RCL",
-      "close": 325.23,
-      "date": "2026-12-18",
-      "ma": 50,
-      "ma_value": 310.451,
-      "day_change_pct": 5.91,
-      "distance_pct": 4.76,
+      "ticker": "HPQ",
+      "close": 31.09,
+      "date": "2026-12-21",
+      "ma": 20,
+      "ma_value": 29.86,
+      "day_change_pct": 4.15,
+      "distance_pct": 4.12,
       "ma_periods": [
+        20,
         50
       ]
     },
     {
-      "ticker": "CRWD",
-      "close": 255.14,
-      "date": "2026-12-18",
-      "ma": 50,
-      "ma_value": 239.427,
-      "day_change_pct": 5.82,
-      "distance_pct": 6.56,
+      "ticker": "APTV",
+      "close": 37.59,
+      "date": "2026-12-21",
+      "ma": 20,
+      "ma_value": 36.863,
+      "day_change_pct": 3.7,
+      "distance_pct": 1.97,
       "ma_periods": [
-        50
+        20
       ]
     }
   ]

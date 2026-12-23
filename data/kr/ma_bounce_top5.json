@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-20T01:20:01+00:00",
+  "updated_at_utc": "2026-12-23T02:45:29+00:00",
   "universe": "한국 대표종목 표본 (코스피·코스닥 전수 아님)",
   "universe_count": 78,
   "scanned_count": 77,
@@ -8,68 +8,69 @@
   "price_basis": "수정 종가",
   "results": [
     {
-      "ticker": "329180.KS",
-      "close": 275000.0,
-      "date": "2026-12-18",
+      "ticker": "139130.KS",
+      "close": 15800.0,
+      "date": "2026-12-23",
       "ma": 20,
-      "ma_value": 257875.0,
-      "day_change_pct": 6.18,
-      "distance_pct": 6.64,
-      "company": "HD현대중공업",
+      "ma_value": 15692.0,
+      "day_change_pct": 1.94,
+      "distance_pct": 0.69,
+      "company": "DGB금융지주",
+      "ma_periods": [
+        20,
+        50
+      ]
+    },
+    {
+      "ticker": "015760.KS",
+      "close": 26750.0,
+      "date": "2026-12-23",
+      "ma": 20,
+      "ma_value": 26705.0,
+      "day_change_pct": 1.9,
+      "distance_pct": 0.17,
+      "company": "한국전력",
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "010140.KS",
-      "close": 15920.0,
-      "date": "2026-12-18",
-      "ma": 20,
-      "ma_value": 15379.5,
-      "day_change_pct": 3.65,
-      "distance_pct": 3.51,
-      "company": "삼성중공업",
-      "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "005380.KS",
-      "close": 272500.0,
-      "date": "2026-12-18",
-      "ma": 20,
-      "ma_value": 270042.761,
-      "day_change_pct": 2.83,
-      "distance_pct": 0.91,
-      "company": "현대차",
-      "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "042660.KS",
-      "close": 53000.0,
-      "date": "2026-12-18",
+      "ticker": "207940.KS",
+      "close": 1430000.0,
+      "date": "2026-12-23",
       "ma": 50,
-      "ma_value": 51440.0,
-      "day_change_pct": 2.71,
-      "distance_pct": 3.03,
-      "company": "한화오션",
+      "ma_value": 1396520.0,
+      "day_change_pct": 1.78,
+      "distance_pct": 2.4,
+      "company": "삼성바이오로직스",
       "ma_periods": [
         50
       ]
     },
     {
-      "ticker": "196170.KQ",
-      "close": 182400.0,
-      "date": "2026-12-18",
-      "ma": 20,
-      "ma_value": 179885.0,
-      "day_change_pct": 2.59,
-      "distance_pct": 1.4,
-      "company": "알테오젠",
+      "ticker": "005490.KS",
+      "close": 278000.0,
+      "date": "2026-12-23",
+      "ma": 50,
+      "ma_value": 271307.342,
+      "day_change_pct": 1.65,
+      "distance_pct": 2.47,
+      "company": "POSCO홀딩스",
       "ma_periods": [
-        20
+        50
+      ]
+    },
+    {
+      "ticker": "259960.KS",
+      "close": 199000.0,
+      "date": "2026-12-23",
+      "ma": 50,
+      "ma_value": 198274.0,
+      "day_change_pct": 1.58,
+      "distance_pct": 0.37,
+      "company": "크래프톤",
+      "ma_periods": [
+        50
       ]
     }
   ]
