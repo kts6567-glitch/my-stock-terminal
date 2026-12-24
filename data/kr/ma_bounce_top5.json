@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-23T02:45:29+00:00",
+  "updated_at_utc": "2026-12-24T02:54:06+00:00",
   "universe": "한국 대표종목 표본 (코스피·코스닥 전수 아님)",
   "universe_count": 78,
   "scanned_count": 77,
@@ -8,67 +8,67 @@
   "price_basis": "수정 종가",
   "results": [
     {
-      "ticker": "139130.KS",
-      "close": 15800.0,
-      "date": "2026-12-23",
+      "ticker": "012330.KS",
+      "close": 461500.0,
+      "date": "2026-12-24",
+      "ma": 200,
+      "ma_value": 446476.807,
+      "day_change_pct": 3.82,
+      "distance_pct": 3.36,
+      "company": "현대모비스",
+      "ma_periods": [
+        200
+      ]
+    },
+    {
+      "ticker": "071050.KS",
+      "close": 151700.0,
+      "date": "2026-12-24",
       "ma": 20,
-      "ma_value": 15692.0,
-      "day_change_pct": 1.94,
-      "distance_pct": 0.69,
-      "company": "DGB금융지주",
+      "ma_value": 149030.0,
+      "day_change_pct": 2.64,
+      "distance_pct": 1.79,
+      "company": "한국금융지주",
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "277810.KQ",
+      "close": 537000.0,
+      "date": "2026-12-24",
+      "ma": 200,
+      "ma_value": 526430.0,
+      "day_change_pct": 2.29,
+      "distance_pct": 2.01,
+      "company": "레인보우로보틱스",
+      "ma_periods": [
+        200
+      ]
+    },
+    {
+      "ticker": "035720.KS",
+      "close": 31250.0,
+      "date": "2026-12-24",
+      "ma": 20,
+      "ma_value": 30815.0,
+      "day_change_pct": 1.79,
+      "distance_pct": 1.41,
+      "company": "카카오",
       "ma_periods": [
         20,
         50
       ]
     },
     {
-      "ticker": "015760.KS",
-      "close": 26750.0,
-      "date": "2026-12-23",
-      "ma": 20,
-      "ma_value": 26705.0,
-      "day_change_pct": 1.9,
-      "distance_pct": 0.17,
-      "company": "한국전력",
-      "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "207940.KS",
-      "close": 1430000.0,
-      "date": "2026-12-23",
+      "ticker": "064350.KS",
+      "close": 74200.0,
+      "date": "2026-12-24",
       "ma": 50,
-      "ma_value": 1396520.0,
+      "ma_value": 72730.0,
       "day_change_pct": 1.78,
-      "distance_pct": 2.4,
-      "company": "삼성바이오로직스",
-      "ma_periods": [
-        50
-      ]
-    },
-    {
-      "ticker": "005490.KS",
-      "close": 278000.0,
-      "date": "2026-12-23",
-      "ma": 50,
-      "ma_value": 271307.342,
-      "day_change_pct": 1.65,
-      "distance_pct": 2.47,
-      "company": "POSCO홀딩스",
-      "ma_periods": [
-        50
-      ]
-    },
-    {
-      "ticker": "259960.KS",
-      "close": 199000.0,
-      "date": "2026-12-23",
-      "ma": 50,
-      "ma_value": 198274.0,
-      "day_change_pct": 1.58,
-      "distance_pct": 0.37,
-      "company": "크래프톤",
+      "distance_pct": 2.02,
+      "company": "현대로템",
       "ma_periods": [
         50
       ]

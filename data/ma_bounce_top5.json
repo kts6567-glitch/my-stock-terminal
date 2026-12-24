@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-23T02:43:13+00:00",
+  "updated_at_utc": "2026-12-24T02:51:58+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -12,66 +12,64 @@
     50,
     200
   ],
-  "total_matches": 113,
+  "total_matches": 152,
   "results": [
     {
-      "ticker": "F",
-      "close": 12.5,
-      "date": "2026-12-21",
-      "ma": 50,
-      "ma_value": 11.876,
-      "day_change_pct": 5.4,
-      "distance_pct": 5.25,
-      "ma_periods": [
-        50,
-        20
-      ]
-    },
-    {
-      "ticker": "FOXA",
-      "close": 71.76,
-      "date": "2026-12-21",
+      "ticker": "COHR",
+      "close": 261.73,
+      "date": "2026-12-23",
       "ma": 20,
-      "ma_value": 68.38,
-      "day_change_pct": 4.88,
-      "distance_pct": 4.94,
+      "ma_value": 252.33,
+      "day_change_pct": 5.27,
+      "distance_pct": 3.73,
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "FOX",
-      "close": 64.13,
-      "date": "2026-12-21",
+      "ticker": "EXE",
+      "close": 85.89,
+      "date": "2026-12-22",
       "ma": 20,
-      "ma_value": 61.212,
-      "day_change_pct": 4.87,
-      "distance_pct": 4.77,
+      "ma_value": 84.115,
+      "day_change_pct": 4.96,
+      "distance_pct": 2.11,
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "HPQ",
-      "close": 31.09,
-      "date": "2026-12-21",
+      "ticker": "NVDA",
+      "close": 140.81,
+      "date": "2026-12-23",
       "ma": 20,
-      "ma_value": 29.86,
-      "day_change_pct": 4.15,
-      "distance_pct": 4.12,
+      "ma_value": 137.904,
+      "day_change_pct": 4.36,
+      "distance_pct": 2.11,
       "ma_periods": [
-        20,
-        50
+        20
       ]
     },
     {
-      "ticker": "APTV",
-      "close": 37.59,
-      "date": "2026-12-21",
+      "ticker": "LUV",
+      "close": 43.01,
+      "date": "2026-12-23",
+      "ma": 200,
+      "ma_value": 42.467,
+      "day_change_pct": 3.76,
+      "distance_pct": 1.28,
+      "ma_periods": [
+        200
+      ]
+    },
+    {
+      "ticker": "GDDY",
+      "close": 104.96,
+      "date": "2026-12-22",
       "ma": 20,
-      "ma_value": 36.863,
-      "day_change_pct": 3.7,
-      "distance_pct": 1.97,
+      "ma_value": 101.691,
+      "day_change_pct": 3.64,
+      "distance_pct": 3.22,
       "ma_periods": [
         20
       ]
