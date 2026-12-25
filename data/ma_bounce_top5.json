@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-24T02:51:58+00:00",
+  "updated_at_utc": "2026-12-25T02:42:12+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -12,66 +12,69 @@
     50,
     200
   ],
-  "total_matches": 152,
+  "total_matches": 195,
   "results": [
     {
-      "ticker": "COHR",
-      "close": 261.73,
-      "date": "2026-12-23",
+      "ticker": "TPR",
+      "close": 129.87,
+      "date": "2026-12-24",
       "ma": 20,
-      "ma_value": 252.33,
-      "day_change_pct": 5.27,
-      "distance_pct": 3.73,
+      "ma_value": 124.612,
+      "day_change_pct": 5.79,
+      "distance_pct": 4.22,
+      "ma_periods": [
+        20,
+        50
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "close": 101.72,
+      "date": "2026-12-24",
+      "ma": 20,
+      "ma_value": 98.602,
+      "day_change_pct": 3.55,
+      "distance_pct": 3.16,
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "EXE",
-      "close": 85.89,
-      "date": "2026-12-22",
+      "ticker": "TSCO",
+      "close": 36.53,
+      "date": "2026-12-24",
       "ma": 20,
-      "ma_value": 84.115,
-      "day_change_pct": 4.96,
+      "ma_value": 36.097,
+      "day_change_pct": 3.31,
+      "distance_pct": 1.2,
+      "ma_periods": [
+        20,
+        50
+      ]
+    },
+    {
+      "ticker": "TRMB",
+      "close": 58.29,
+      "date": "2026-12-24",
+      "ma": 50,
+      "ma_value": 57.086,
+      "day_change_pct": 3.31,
       "distance_pct": 2.11,
       "ma_periods": [
-        20
+        50
       ]
     },
     {
-      "ticker": "NVDA",
-      "close": 140.81,
-      "date": "2026-12-23",
+      "ticker": "KHC",
+      "close": 24.57,
+      "date": "2026-12-24",
       "ma": 20,
-      "ma_value": 137.904,
-      "day_change_pct": 4.36,
-      "distance_pct": 2.11,
+      "ma_value": 24.52,
+      "day_change_pct": 2.8,
+      "distance_pct": 0.21,
       "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "LUV",
-      "close": 43.01,
-      "date": "2026-12-23",
-      "ma": 200,
-      "ma_value": 42.467,
-      "day_change_pct": 3.76,
-      "distance_pct": 1.28,
-      "ma_periods": [
-        200
-      ]
-    },
-    {
-      "ticker": "GDDY",
-      "close": 104.96,
-      "date": "2026-12-22",
-      "ma": 20,
-      "ma_value": 101.691,
-      "day_change_pct": 3.64,
-      "distance_pct": 3.22,
-      "ma_periods": [
-        20
+        20,
+        50
       ]
     }
   ]

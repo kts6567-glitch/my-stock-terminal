@@ -1,469 +1,477 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-24T02:51:58+00:00",
+  "updated_at_utc": "2026-12-25T02:42:12+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
   "source": "Yahoo Finance via unofficial yfinance; data may be delayed or unavailable",
   "price_basis": "adjusted daily close",
-  "as_of_date": "2026-12-23",
+  "as_of_date": "2026-12-24",
   "ranking": "daily share volume, not realtime",
   "results": [
     {
       "ticker": "NVDA",
-      "close": 140.81,
-      "date": "2026-12-23",
-      "volume": 198289500,
-      "volume_1w": 1416484100,
-      "volume_1m": 5898126300
+      "close": 141.83,
+      "date": "2026-12-24",
+      "volume": 116821500,
+      "volume_1w": 1144429300,
+      "volume_1m": 5630748800
+    },
+    {
+      "ticker": "SNDK",
+      "close": 87.46,
+      "date": "2026-12-24",
+      "volume": 51508200,
+      "volume_1w": 437208900,
+      "volume_1m": 2305219200
     },
     {
       "ticker": "INTC",
-      "close": 58.0,
-      "date": "2026-12-23",
-      "volume": 64209600,
-      "volume_1w": 502652400,
-      "volume_1m": 2069136400
-    },
-    {
-      "ticker": "CSCO",
-      "close": 131.09,
-      "date": "2026-12-23",
-      "volume": 43253700,
-      "volume_1w": 233801700,
-      "volume_1m": 656074300
-    },
-    {
-      "ticker": "PFE",
-      "close": 26.45,
-      "date": "2026-12-23",
-      "volume": 35457400,
-      "volume_1w": 250913700,
-      "volume_1m": 817723500
-    },
-    {
-      "ticker": "NFLX",
-      "close": 64.75,
-      "date": "2026-12-23",
-      "volume": 35078600,
-      "volume_1w": 249091800,
-      "volume_1m": 869160600
+      "close": 57.07,
+      "date": "2026-12-24",
+      "volume": 39582200,
+      "volume_1w": 423659900,
+      "volume_1m": 1976477500
     },
     {
       "ticker": "F",
-      "close": 12.59,
-      "date": "2026-12-23",
-      "volume": 33843900,
-      "volume_1w": 260302500,
-      "volume_1m": 1202160700
+      "close": 12.75,
+      "date": "2026-12-24",
+      "volume": 19567500,
+      "volume_1w": 236206600,
+      "volume_1m": 1160108600
     },
     {
-      "ticker": "T",
-      "close": 24.18,
-      "date": "2026-12-23",
-      "volume": 27870700,
-      "volume_1w": 232145400,
-      "volume_1m": 991357700
-    },
-    {
-      "ticker": "AAPL",
-      "close": 342.43,
-      "date": "2026-12-23",
-      "volume": 24380300,
-      "volume_1w": 304842600,
-      "volume_1m": 945934700
+      "ticker": "NFLX",
+      "close": 65.59,
+      "date": "2026-12-24",
+      "volume": 18554100,
+      "volume_1w": 224957600,
+      "volume_1m": 851702700
     },
     {
       "ticker": "MU",
-      "close": 771.03,
-      "date": "2026-12-23",
-      "volume": 23402300,
-      "volume_1w": 205364600,
-      "volume_1m": 832304100
+      "close": 760.19,
+      "date": "2026-12-24",
+      "volume": 15601300,
+      "volume_1w": 168701100,
+      "volume_1m": 808950800
+    },
+    {
+      "ticker": "HOOD",
+      "close": 76.64,
+      "date": "2026-12-24",
+      "volume": 15538300,
+      "volume_1w": 76786400,
+      "volume_1m": 392068000
     },
     {
       "ticker": "SMCI",
-      "close": 27.4,
-      "date": "2026-12-23",
-      "volume": 23001700,
-      "volume_1w": 149270800,
-      "volume_1m": 676227800
+      "close": 27.68,
+      "date": "2026-12-24",
+      "volume": 14677700,
+      "volume_1w": 127965600,
+      "volume_1m": 651680500
     },
     {
-      "ticker": "AMZN",
-      "close": 273.24,
-      "date": "2026-12-23",
-      "volume": 22809800,
-      "volume_1w": 242294800,
-      "volume_1m": 884849300
-    },
-    {
-      "ticker": "TSLA",
-      "close": 394.02,
-      "date": "2026-12-23",
-      "volume": 20822700,
-      "volume_1w": 150394600,
-      "volume_1m": 725218700
+      "ticker": "RKT",
+      "close": 15.64,
+      "date": "2026-12-24",
+      "volume": 14579000,
+      "volume_1w": 150947700,
+      "volume_1m": 1107771100
     },
     {
       "ticker": "WMT",
-      "close": 123.35,
-      "date": "2026-12-23",
-      "volume": 20541100,
-      "volume_1w": 153712400,
-      "volume_1m": 508445300
-    },
-    {
-      "ticker": "PCG",
-      "close": 14.79,
-      "date": "2026-12-23",
-      "volume": 20530700,
-      "volume_1w": 129332200,
-      "volume_1m": 599198900
+      "close": 124.71,
+      "date": "2026-12-24",
+      "volume": 14563300,
+      "volume_1w": 145740500,
+      "volume_1m": 499383800
     },
     {
       "ticker": "BAC",
-      "close": 46.89,
-      "date": "2026-12-23",
-      "volume": 19834800,
-      "volume_1w": 230910500,
-      "volume_1m": 967455900
-    },
-    {
-      "ticker": "CMCSA",
-      "close": 27.1,
-      "date": "2026-12-23",
-      "volume": 19798900,
-      "volume_1w": 176460400,
-      "volume_1m": 669013200
-    },
-    {
-      "ticker": "GOOGL",
-      "close": 289.42,
-      "date": "2026-12-23",
-      "volume": 19762400,
-      "volume_1w": 175937100,
-      "volume_1m": 746048900
-    },
-    {
-      "ticker": "HBAN",
-      "close": 13.39,
-      "date": "2026-12-23",
-      "volume": 19365400,
-      "volume_1w": 151647600,
-      "volume_1m": 654778700
-    },
-    {
-      "ticker": "AVGO",
-      "close": 399.65,
-      "date": "2026-12-23",
-      "volume": 18112300,
-      "volume_1w": 215942100,
-      "volume_1m": 731425300
-    },
-    {
-      "ticker": "NKE",
-      "close": 33.01,
-      "date": "2026-12-23",
-      "volume": 16980000,
-      "volume_1w": 195723400,
-      "volume_1m": 553532100
-    },
-    {
-      "ticker": "AMD",
-      "close": 487.62,
-      "date": "2026-12-23",
-      "volume": 15691400,
-      "volume_1w": 127024000,
-      "volume_1m": 585597300
+      "close": 47.45,
+      "date": "2026-12-24",
+      "volume": 14152800,
+      "volume_1w": 191568400,
+      "volume_1m": 944735400
     },
     {
       "ticker": "SKYD",
-      "close": 8.48,
-      "date": "2026-12-23",
-      "volume": 15649800,
-      "volume_1w": 183463800,
-      "volume_1m": 464738200
+      "close": 8.77,
+      "date": "2026-12-24",
+      "volume": 14077700,
+      "volume_1w": 156574600,
+      "volume_1m": 465635200
     },
     {
-      "ticker": "CCL",
-      "close": 30.4,
-      "date": "2026-12-23",
-      "volume": 13619700,
-      "volume_1w": 157304300,
-      "volume_1m": 407883700
+      "ticker": "AMZN",
+      "close": 274.21,
+      "date": "2026-12-24",
+      "volume": 13949800,
+      "volume_1w": 208686200,
+      "volume_1m": 864955400
     },
     {
-      "ticker": "HAL",
-      "close": 30.51,
-      "date": "2026-12-23",
-      "volume": 12838800,
-      "volume_1w": 61049800,
-      "volume_1m": 240444900
+      "ticker": "TSLA",
+      "close": 393.52,
+      "date": "2026-12-24",
+      "volume": 13762900,
+      "volume_1w": 137579700,
+      "volume_1m": 710275500
     },
     {
-      "ticker": "VZ",
-      "close": 50.86,
-      "date": "2026-12-23",
-      "volume": 12599800,
-      "volume_1w": 140706600,
-      "volume_1m": 467507300
+      "ticker": "PCG",
+      "close": 15.01,
+      "date": "2026-12-24",
+      "volume": 13423300,
+      "volume_1w": 116534600,
+      "volume_1m": 591089300
     },
     {
-      "ticker": "WFC",
-      "close": 79.41,
-      "date": "2026-12-23",
-      "volume": 12591200,
-      "volume_1w": 85654400,
-      "volume_1m": 291596000
+      "ticker": "GOOGL",
+      "close": 292.91,
+      "date": "2026-12-24",
+      "volume": 13247100,
+      "volume_1w": 152835100,
+      "volume_1m": 725471900
+    },
+    {
+      "ticker": "T",
+      "close": 24.44,
+      "date": "2026-12-24",
+      "volume": 13091500,
+      "volume_1w": 207580600,
+      "volume_1m": 961915900
+    },
+    {
+      "ticker": "AAPL",
+      "close": 345.67,
+      "date": "2026-12-24",
+      "volume": 12929900,
+      "volume_1w": 255197600,
+      "volume_1m": 917650200
+    },
+    {
+      "ticker": "PFE",
+      "close": 26.71,
+      "date": "2026-12-24",
+      "volume": 12224400,
+      "volume_1w": 219777900,
+      "volume_1m": 798881200
+    },
+    {
+      "ticker": "CMCSA",
+      "close": 27.36,
+      "date": "2026-12-24",
+      "volume": 9873800,
+      "volume_1w": 157931200,
+      "volume_1m": 652134600
+    },
+    {
+      "ticker": "AVGO",
+      "close": 398.38,
+      "date": "2026-12-24",
+      "volume": 9754900,
+      "volume_1w": 183143900,
+      "volume_1m": 710011300
+    },
+    {
+      "ticker": "CSCO",
+      "close": 133.23,
+      "date": "2026-12-24",
+      "volume": 9262000,
+      "volume_1w": 197857700,
+      "volume_1m": 642562300
     },
     {
       "ticker": "ORCL",
-      "close": 117.82,
-      "date": "2026-12-23",
-      "volume": 12505400,
-      "volume_1w": 157913200,
-      "volume_1m": 793902000
+      "close": 120.04,
+      "date": "2026-12-24",
+      "volume": 9224700,
+      "volume_1w": 120268100,
+      "volume_1m": 782166100
     },
     {
-      "ticker": "MSFT",
-      "close": 460.21,
-      "date": "2026-12-23",
-      "volume": 12445700,
-      "volume_1w": 157668900,
-      "volume_1m": 584578100
+      "ticker": "AMD",
+      "close": 481.1,
+      "date": "2026-12-24",
+      "volume": 9152000,
+      "volume_1w": 104893700,
+      "volume_1m": 548626800
+    },
+    {
+      "ticker": "HPE",
+      "close": 50.92,
+      "date": "2026-12-24",
+      "volume": 9055100,
+      "volume_1w": 78585700,
+      "volume_1m": 394603800
+    },
+    {
+      "ticker": "HBAN",
+      "close": 13.59,
+      "date": "2026-12-24",
+      "volume": 8631800,
+      "volume_1w": 125947200,
+      "volume_1m": 646700300
+    },
+    {
+      "ticker": "NKE",
+      "close": 33.29,
+      "date": "2026-12-24",
+      "volume": 8595800,
+      "volume_1w": 163171200,
+      "volume_1m": 531393900
+    },
+    {
+      "ticker": "VZ",
+      "close": 51.29,
+      "date": "2026-12-24",
+      "volume": 8198900,
+      "volume_1w": 128924200,
+      "volume_1m": 457788600
+    },
+    {
+      "ticker": "PLTR",
+      "close": 208.16,
+      "date": "2026-12-24",
+      "volume": 7639900,
+      "volume_1w": 108460000,
+      "volume_1m": 403065700
     },
     {
       "ticker": "MRVL",
-      "close": 164.58,
-      "date": "2026-12-23",
-      "volume": 12142000,
-      "volume_1w": 122617500,
-      "volume_1m": 565563800
+      "close": 160.61,
+      "date": "2026-12-24",
+      "volume": 7486100,
+      "volume_1w": 97238600,
+      "volume_1m": 544944600
     },
     {
-      "ticker": "MCHP",
-      "close": 66.85,
-      "date": "2026-12-23",
-      "volume": 11915000,
-      "volume_1w": 124469500,
-      "volume_1m": 350873200
+      "ticker": "GOOG",
+      "close": 289.2,
+      "date": "2026-12-24",
+      "volume": 7330200,
+      "volume_1w": 107783400,
+      "volume_1m": 479817400
     },
     {
-      "ticker": "CPRT",
-      "close": 33.83,
-      "date": "2026-12-23",
-      "volume": 11774900,
-      "volume_1w": 92646700,
-      "volume_1m": 320212500
-    },
-    {
-      "ticker": "PPL",
-      "close": 33.23,
-      "date": "2026-12-23",
-      "volume": 11519300,
-      "volume_1w": 57437000,
-      "volume_1m": 213459000
-    },
-    {
-      "ticker": "DVN",
-      "close": 42.86,
-      "date": "2026-12-23",
-      "volume": 11502500,
-      "volume_1w": 71971800,
-      "volume_1m": 279876800
-    },
-    {
-      "ticker": "KMI",
-      "close": 33.58,
-      "date": "2026-12-23",
-      "volume": 11393100,
-      "volume_1w": 65501400,
-      "volume_1m": 288964500
-    },
-    {
-      "ticker": "DIS",
-      "close": 134.94,
-      "date": "2026-12-23",
-      "volume": 11005800,
-      "volume_1w": 65648300,
-      "volume_1m": 279124300
-    },
-    {
-      "ticker": "HPQ",
-      "close": 32.02,
-      "date": "2026-12-23",
-      "volume": 10411200,
-      "volume_1w": 68140500,
-      "volume_1m": 318895700
-    },
-    {
-      "ticker": "APH",
-      "close": 78.31,
-      "date": "2026-12-23",
-      "volume": 10345600,
-      "volume_1w": 84593300,
-      "volume_1m": 330392200
+      "ticker": "MSFT",
+      "close": 466.63,
+      "date": "2026-12-24",
+      "volume": 7264200,
+      "volume_1w": 129334100,
+      "volume_1m": 568785100
     },
     {
       "ticker": "KO",
-      "close": 93.59,
-      "date": "2026-12-23",
-      "volume": 10065300,
-      "volume_1w": 100339500,
-      "volume_1m": 410661800
+      "close": 94.07,
+      "date": "2026-12-24",
+      "volume": 7077100,
+      "volume_1w": 89903400,
+      "volume_1m": 396133600
+    },
+    {
+      "ticker": "CPRT",
+      "close": 34.14,
+      "date": "2026-12-24",
+      "volume": 7015700,
+      "volume_1w": 84273000,
+      "volume_1m": 314542100
+    },
+    {
+      "ticker": "NOW",
+      "close": 80.26,
+      "date": "2026-12-24",
+      "volume": 6882600,
+      "volume_1w": 89543900,
+      "volume_1m": 399055300
+    },
+    {
+      "ticker": "CCL",
+      "close": 30.51,
+      "date": "2026-12-24",
+      "volume": 6656500,
+      "volume_1w": 139413000,
+      "volume_1m": 402566100
+    },
+    {
+      "ticker": "UBER",
+      "close": 61.67,
+      "date": "2026-12-24",
+      "volume": 6633200,
+      "volume_1w": 88594200,
+      "volume_1m": 456844100
+    },
+    {
+      "ticker": "HPQ",
+      "close": 32.94,
+      "date": "2026-12-24",
+      "volume": 6432000,
+      "volume_1w": 64006500,
+      "volume_1m": 298255400
+    },
+    {
+      "ticker": "DVN",
+      "close": 43.59,
+      "date": "2026-12-24",
+      "volume": 6080800,
+      "volume_1w": 66256200,
+      "volume_1m": 272751100
+    },
+    {
+      "ticker": "COIN",
+      "close": 101.72,
+      "date": "2026-12-24",
+      "volume": 5863500,
+      "volume_1w": 39875200,
+      "volume_1m": 213747100
+    },
+    {
+      "ticker": "NCLH",
+      "close": 18.45,
+      "date": "2026-12-24",
+      "volume": 5854400,
+      "volume_1w": 83607800,
+      "volume_1m": 311108000
+    },
+    {
+      "ticker": "MDLZ",
+      "close": 63.89,
+      "date": "2026-12-24",
+      "volume": 5560500,
+      "volume_1w": 49050100,
+      "volume_1m": 196049200
+    },
+    {
+      "ticker": "KHC",
+      "close": 24.57,
+      "date": "2026-12-24",
+      "volume": 5410600,
+      "volume_1w": 65413700,
+      "volume_1m": 337376000
+    },
+    {
+      "ticker": "META",
+      "close": 736.89,
+      "date": "2026-12-24",
+      "volume": 5385100,
+      "volume_1w": 59293600,
+      "volume_1m": 300515100
+    },
+    {
+      "ticker": "LVS",
+      "close": 36.61,
+      "date": "2026-12-24",
+      "volume": 5323000,
+      "volume_1w": 33884300,
+      "volume_1m": 151865900
     },
     {
       "ticker": "BMY",
-      "close": 56.1,
-      "date": "2026-12-23",
-      "volume": 9620400,
-      "volume_1w": 82276900,
-      "volume_1m": 330469200
-    },
-    {
-      "ticker": "MRK",
-      "close": 137.88,
-      "date": "2026-12-23",
-      "volume": 9373600,
-      "volume_1w": 62593900,
-      "volume_1m": 255716100
-    },
-    {
-      "ticker": "FISV",
-      "close": 50.58,
-      "date": "2026-12-23",
-      "volume": 9340400,
-      "volume_1w": 34415400,
-      "volume_1m": 144114800
-    },
-    {
-      "ticker": "FCX",
-      "close": 51.53,
-      "date": "2026-12-23",
-      "volume": 9061500,
-      "volume_1w": 64444100,
-      "volume_1m": 292762700
-    },
-    {
-      "ticker": "GIS",
-      "close": 30.25,
-      "date": "2026-12-23",
-      "volume": 8913500,
-      "volume_1w": 75233000,
-      "volume_1m": 227770200
-    },
-    {
-      "ticker": "LRCX",
-      "close": 181.28,
-      "date": "2026-12-23",
-      "volume": 8910600,
-      "volume_1w": 72502600,
-      "volume_1m": 273859900
-    },
-    {
-      "ticker": "XOM",
-      "close": 159.18,
-      "date": "2026-12-23",
-      "volume": 8813400,
-      "volume_1w": 86036800,
-      "volume_1m": 309706400
-    },
-    {
-      "ticker": "CMG",
-      "close": 37.04,
-      "date": "2026-12-23",
-      "volume": 8722300,
-      "volume_1w": 95734500,
-      "volume_1m": 351015100
-    },
-    {
-      "ticker": "SLB",
-      "close": 46.38,
-      "date": "2026-12-23",
-      "volume": 8671000,
-      "volume_1w": 60137900,
-      "volume_1m": 224272800
-    },
-    {
-      "ticker": "BSX",
-      "close": 46.53,
-      "date": "2026-12-23",
-      "volume": 8653100,
-      "volume_1w": 86797100,
-      "volume_1m": 324302100
-    },
-    {
-      "ticker": "RF",
-      "close": 24.34,
-      "date": "2026-12-23",
-      "volume": 8372800,
-      "volume_1w": 61002800,
-      "volume_1m": 263196200
-    },
-    {
-      "ticker": "GM",
-      "close": 90.61,
-      "date": "2026-12-23",
-      "volume": 8251100,
-      "volume_1w": 119138400,
-      "volume_1m": 226662200
+      "close": 56.53,
+      "date": "2026-12-24",
+      "volume": 5240800,
+      "volume_1w": 68273100,
+      "volume_1m": 323466000
     },
     {
       "ticker": "KEY",
-      "close": 18.05,
-      "date": "2026-12-23",
-      "volume": 8189600,
-      "volume_1w": 78319300,
-      "volume_1m": 358864700
+      "close": 18.17,
+      "date": "2026-12-24",
+      "volume": 5091400,
+      "volume_1w": 67002000,
+      "volume_1m": 349735100
     },
     {
-      "ticker": "MNST",
-      "close": 44.4,
-      "date": "2026-12-23",
-      "volume": 7228600,
-      "volume_1w": 73676800,
-      "volume_1m": 242006100
+      "ticker": "XOM",
+      "close": 160.16,
+      "date": "2026-12-24",
+      "volume": 4939000,
+      "volume_1w": 77934200,
+      "volume_1m": 302887600
     },
     {
-      "ticker": "QCOM",
-      "close": 164.19,
-      "date": "2026-12-23",
-      "volume": 6282800,
-      "volume_1w": 63089700,
-      "volume_1m": 235764000
+      "ticker": "MCHP",
+      "close": 67.3,
+      "date": "2026-12-24",
+      "volume": 4704700,
+      "volume_1w": 110895500,
+      "volume_1m": 335980300
     },
     {
-      "ticker": "C",
-      "close": 111.48,
-      "date": "2026-12-23",
-      "volume": 6131100,
-      "volume_1w": 59097500,
-      "volume_1m": 254381600
+      "ticker": "BSX",
+      "close": 47.05,
+      "date": "2026-12-24",
+      "volume": 4609700,
+      "volume_1w": 72703600,
+      "volume_1m": 311031900
+    },
+    {
+      "ticker": "BE",
+      "close": 212.42,
+      "date": "2026-12-24",
+      "volume": 4405600,
+      "volume_1w": 42150800,
+      "volume_1m": 289541200
+    },
+    {
+      "ticker": "CMG",
+      "close": 37.17,
+      "date": "2026-12-24",
+      "volume": 4287400,
+      "volume_1w": 76527700,
+      "volume_1m": 342255200
+    },
+    {
+      "ticker": "APH",
+      "close": 78.47,
+      "date": "2026-12-24",
+      "volume": 3820600,
+      "volume_1w": 67299200,
+      "volume_1m": 317751200
+    },
+    {
+      "ticker": "WFC",
+      "close": 79.84,
+      "date": "2026-12-24",
+      "volume": 3560000,
+      "volume_1w": 67520900,
+      "volume_1m": 283875700
     },
     {
       "ticker": "KDP",
-      "close": 33.16,
-      "date": "2026-12-23",
-      "volume": 6051800,
-      "volume_1w": 68231400,
-      "volume_1m": 318445100
-    },
-    {
-      "ticker": "KLAC",
-      "close": 140.57,
-      "date": "2026-12-23",
-      "volume": 5592300,
-      "volume_1w": 61725500,
-      "volume_1m": 245635000
+      "close": 33.41,
+      "date": "2026-12-24",
+      "volume": 3511500,
+      "volume_1w": 60251600,
+      "volume_1m": 307959900
     },
     {
       "ticker": "KMB",
-      "close": 101.52,
-      "date": "2026-12-23",
-      "volume": 4847700,
-      "volume_1w": 106646100,
-      "volume_1m": 203070900
+      "close": 103.35,
+      "date": "2026-12-24",
+      "volume": 2754600,
+      "volume_1w": 100716200,
+      "volume_1m": 200052300
+    },
+    {
+      "ticker": "GM",
+      "close": 91.67,
+      "date": "2026-12-24",
+      "volume": 2149700,
+      "volume_1w": 112845400,
+      "volume_1m": 223984700
+    },
+    {
+      "ticker": "ROIV",
+      "close": 43.62,
+      "date": "2026-12-24",
+      "volume": 1889700,
+      "volume_1w": 160746800,
+      "volume_1m": 288449300
     }
   ]
 }

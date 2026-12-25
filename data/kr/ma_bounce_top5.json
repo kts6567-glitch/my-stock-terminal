@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-24T02:54:06+00:00",
+  "updated_at_utc": "2026-12-25T02:44:17+00:00",
   "universe": "한국 대표종목 표본 (코스피·코스닥 전수 아님)",
   "universe_count": 78,
   "scanned_count": 77,
@@ -9,68 +9,67 @@
   "results": [
     {
       "ticker": "012330.KS",
-      "close": 461500.0,
+      "close": 460500.0,
       "date": "2026-12-24",
       "ma": 200,
-      "ma_value": 446476.807,
-      "day_change_pct": 3.82,
-      "distance_pct": 3.36,
+      "ma_value": 446471.806,
+      "day_change_pct": 3.6,
+      "distance_pct": 3.14,
       "company": "현대모비스",
       "ma_periods": [
         200
       ]
     },
     {
-      "ticker": "071050.KS",
-      "close": 151700.0,
-      "date": "2026-12-24",
-      "ma": 20,
-      "ma_value": 149030.0,
-      "day_change_pct": 2.64,
-      "distance_pct": 1.79,
-      "company": "한국금융지주",
-      "ma_periods": [
-        20
-      ]
-    },
-    {
       "ticker": "277810.KQ",
-      "close": 537000.0,
+      "close": 536000.0,
       "date": "2026-12-24",
       "ma": 200,
-      "ma_value": 526430.0,
-      "day_change_pct": 2.29,
-      "distance_pct": 2.01,
+      "ma_value": 526425.0,
+      "day_change_pct": 2.1,
+      "distance_pct": 1.82,
       "company": "레인보우로보틱스",
       "ma_periods": [
         200
       ]
     },
     {
-      "ticker": "035720.KS",
-      "close": 31250.0,
+      "ticker": "108490.KQ",
+      "close": 265500.0,
       "date": "2026-12-24",
-      "ma": 20,
-      "ma_value": 30815.0,
-      "day_change_pct": 1.79,
-      "distance_pct": 1.41,
-      "company": "카카오",
+      "ma": 50,
+      "ma_value": 258220.0,
+      "day_change_pct": 1.92,
+      "distance_pct": 2.82,
+      "company": "로보티즈",
       "ma_periods": [
-        20,
         50
       ]
     },
     {
-      "ticker": "064350.KS",
-      "close": 74200.0,
+      "ticker": "175330.KS",
+      "close": 24200.0,
       "date": "2026-12-24",
-      "ma": 50,
-      "ma_value": 72730.0,
-      "day_change_pct": 1.78,
-      "distance_pct": 2.02,
-      "company": "현대로템",
+      "ma": 20,
+      "ma_value": 23692.5,
+      "day_change_pct": 1.04,
+      "distance_pct": 2.14,
+      "company": "JB금융지주",
       "ma_periods": [
-        50
+        20
+      ]
+    },
+    {
+      "ticker": "071050.KS",
+      "close": 149200.0,
+      "date": "2026-12-24",
+      "ma": 20,
+      "ma_value": 148905.0,
+      "day_change_pct": 0.95,
+      "distance_pct": 0.2,
+      "company": "한국금융지주",
+      "ma_periods": [
+        20
       ]
     }
   ]
