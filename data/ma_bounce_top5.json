@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-27T01:46:34+00:00",
+  "updated_at_utc": "2026-12-30T02:53:46+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -12,69 +12,66 @@
     50,
     200
   ],
-  "total_matches": 195,
+  "total_matches": 82,
   "results": [
     {
-      "ticker": "TPR",
-      "close": 129.87,
-      "date": "2026-12-24",
-      "ma": 20,
-      "ma_value": 124.612,
-      "day_change_pct": 5.79,
-      "distance_pct": 4.22,
+      "ticker": "MRNA",
+      "close": 251.0,
+      "date": "2026-12-29",
+      "ma": 50,
+      "ma_value": 232.368,
+      "day_change_pct": 6.89,
+      "distance_pct": 8.02,
       "ma_periods": [
-        20,
         50
       ]
     },
     {
-      "ticker": "COIN",
-      "close": 101.72,
-      "date": "2026-12-24",
+      "ticker": "VLO",
+      "close": 377.71,
+      "date": "2026-12-29",
+      "ma": 50,
+      "ma_value": 363.947,
+      "day_change_pct": 3.18,
+      "distance_pct": 3.78,
+      "ma_periods": [
+        50
+      ]
+    },
+    {
+      "ticker": "PSX",
+      "close": 261.85,
+      "date": "2026-12-29",
+      "ma": 50,
+      "ma_value": 255.478,
+      "day_change_pct": 3.11,
+      "distance_pct": 2.49,
+      "ma_periods": [
+        50
+      ]
+    },
+    {
+      "ticker": "MPC",
+      "close": 376.57,
+      "date": "2026-12-29",
       "ma": 20,
-      "ma_value": 98.602,
-      "day_change_pct": 3.55,
-      "distance_pct": 3.16,
+      "ma_value": 362.507,
+      "day_change_pct": 3.06,
+      "distance_pct": 3.88,
       "ma_periods": [
         20
       ]
     },
     {
-      "ticker": "TSCO",
-      "close": 36.53,
-      "date": "2026-12-24",
-      "ma": 20,
-      "ma_value": 36.097,
-      "day_change_pct": 3.31,
-      "distance_pct": 1.2,
+      "ticker": "TPR",
+      "close": 133.83,
+      "date": "2026-12-29",
+      "ma": 200,
+      "ma_value": 132.964,
+      "day_change_pct": 2.29,
+      "distance_pct": 0.65,
       "ma_periods": [
-        20,
-        50
-      ]
-    },
-    {
-      "ticker": "TRMB",
-      "close": 58.29,
-      "date": "2026-12-24",
-      "ma": 50,
-      "ma_value": 57.086,
-      "day_change_pct": 3.31,
-      "distance_pct": 2.11,
-      "ma_periods": [
-        50
-      ]
-    },
-    {
-      "ticker": "KHC",
-      "close": 24.57,
-      "date": "2026-12-24",
-      "ma": 20,
-      "ma_value": 24.52,
-      "day_change_pct": 2.8,
-      "distance_pct": 0.21,
-      "ma_periods": [
-        20,
-        50
+        200
       ]
     }
   ]

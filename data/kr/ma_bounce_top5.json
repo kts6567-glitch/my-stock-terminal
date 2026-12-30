@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-27T01:48:14+00:00",
+  "updated_at_utc": "2026-12-30T02:56:02+00:00",
   "universe": "한국 대표종목 표본 (코스피·코스닥 전수 아님)",
   "universe_count": 78,
   "scanned_count": 77,
@@ -8,68 +8,71 @@
   "price_basis": "수정 종가",
   "results": [
     {
-      "ticker": "012330.KS",
-      "close": 460500.0,
-      "date": "2026-12-24",
-      "ma": 200,
-      "ma_value": 446471.806,
-      "day_change_pct": 3.6,
-      "distance_pct": 3.14,
-      "company": "현대모비스",
+      "ticker": "352820.KS",
+      "close": 189300.0,
+      "date": "2026-12-30",
+      "ma": 20,
+      "ma_value": 177740.0,
+      "day_change_pct": 7.5,
+      "distance_pct": 6.5,
+      "company": "하이브",
       "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "041510.KQ",
+      "close": 95500.0,
+      "date": "2026-12-30",
+      "ma": 20,
+      "ma_value": 90985.0,
+      "day_change_pct": 4.83,
+      "distance_pct": 4.96,
+      "company": "에스엠",
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "302440.KS",
+      "close": 39150.0,
+      "date": "2026-12-30",
+      "ma": 20,
+      "ma_value": 38050.0,
+      "day_change_pct": 4.26,
+      "distance_pct": 2.89,
+      "company": "SK바이오사이언스",
+      "ma_periods": [
+        20,
+        50,
         200
       ]
     },
     {
-      "ticker": "277810.KQ",
-      "close": 536000.0,
-      "date": "2026-12-24",
-      "ma": 200,
-      "ma_value": 526425.0,
-      "day_change_pct": 2.1,
-      "distance_pct": 1.82,
-      "company": "레인보우로보틱스",
-      "ma_periods": [
-        200
-      ]
-    },
-    {
-      "ticker": "108490.KQ",
-      "close": 265500.0,
-      "date": "2026-12-24",
+      "ticker": "251270.KS",
+      "close": 33100.0,
+      "date": "2026-12-30",
       "ma": 50,
-      "ma_value": 258220.0,
-      "day_change_pct": 1.92,
-      "distance_pct": 2.82,
-      "company": "로보티즈",
+      "ma_value": 32441.0,
+      "day_change_pct": 2.8,
+      "distance_pct": 2.03,
+      "company": "넷마블",
       "ma_periods": [
         50
       ]
     },
     {
-      "ticker": "175330.KS",
-      "close": 24200.0,
-      "date": "2026-12-24",
+      "ticker": "036570.KS",
+      "close": 191800.0,
+      "date": "2026-12-30",
       "ma": 20,
-      "ma_value": 23692.5,
-      "day_change_pct": 1.04,
-      "distance_pct": 2.14,
-      "company": "JB금융지주",
+      "ma_value": 184920.0,
+      "day_change_pct": 2.62,
+      "distance_pct": 3.72,
+      "company": "엔씨소프트",
       "ma_periods": [
-        20
-      ]
-    },
-    {
-      "ticker": "071050.KS",
-      "close": 149200.0,
-      "date": "2026-12-24",
-      "ma": 20,
-      "ma_value": 148905.0,
-      "day_change_pct": 0.95,
-      "distance_pct": 0.2,
-      "company": "한국금융지주",
-      "ma_periods": [
-        20
+        20,
+        50
       ]
     }
   ]
