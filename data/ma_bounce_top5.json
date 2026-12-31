@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-30T02:53:46+00:00",
+  "updated_at_utc": "2026-12-31T02:54:53+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -12,66 +12,70 @@
     50,
     200
   ],
-  "total_matches": 82,
+  "total_matches": 17,
   "results": [
     {
-      "ticker": "MRNA",
-      "close": 251.0,
-      "date": "2026-12-29",
+      "ticker": "ABT",
+      "close": 111.44,
+      "date": "2026-12-30",
       "ma": 50,
-      "ma_value": 232.368,
-      "day_change_pct": 6.89,
-      "distance_pct": 8.02,
+      "ma_value": 106.117,
+      "day_change_pct": 4.17,
+      "distance_pct": 5.02,
       "ma_periods": [
         50
       ]
     },
     {
-      "ticker": "VLO",
-      "close": 377.71,
-      "date": "2026-12-29",
+      "ticker": "DDOG",
+      "close": 202.44,
+      "date": "2026-12-30",
       "ma": 50,
-      "ma_value": 363.947,
-      "day_change_pct": 3.18,
-      "distance_pct": 3.78,
+      "ma_value": 198.442,
+      "day_change_pct": 3.79,
+      "distance_pct": 2.01,
       "ma_periods": [
         50
       ]
     },
     {
-      "ticker": "PSX",
-      "close": 261.85,
-      "date": "2026-12-29",
-      "ma": 50,
-      "ma_value": 255.478,
-      "day_change_pct": 3.11,
-      "distance_pct": 2.49,
-      "ma_periods": [
-        50
-      ]
-    },
-    {
-      "ticker": "MPC",
-      "close": 376.57,
-      "date": "2026-12-29",
+      "ticker": "LUV",
+      "close": 43.76,
+      "date": "2026-12-30",
       "ma": 20,
-      "ma_value": 362.507,
-      "day_change_pct": 3.06,
-      "distance_pct": 3.88,
+      "ma_value": 43.239,
+      "day_change_pct": 2.22,
+      "distance_pct": 1.2,
       "ma_periods": [
-        20
+        20,
+        200
       ]
     },
     {
-      "ticker": "TPR",
-      "close": 133.83,
-      "date": "2026-12-29",
+      "ticker": "NCLH",
+      "close": 17.97,
+      "date": "2026-12-30",
       "ma": 200,
-      "ma_value": 132.964,
-      "day_change_pct": 2.29,
-      "distance_pct": 0.65,
+      "ma_value": 17.877,
+      "day_change_pct": 2.04,
+      "distance_pct": 0.52,
       "ma_periods": [
-        200
+        200,
+        50
+      ]
+    },
+    {
+      "ticker": "UAL",
+      "close": 109.94,
+      "date": "2026-12-30",
+      "ma": 200,
+      "ma_value": 108.535,
+      "day_change_pct": 1.91,
+      "distance_pct": 1.29,
+      "ma_periods": [
+        200,
+        50,
+        20
       ]
     }
   ]

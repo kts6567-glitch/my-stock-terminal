@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-30T02:56:02+00:00",
+  "updated_at_utc": "2026-12-31T02:57:03+00:00",
   "universe": "한국 대표종목 표본 (코스피·코스닥 전수 아님)",
   "universe_count": 78,
   "scanned_count": 77,
@@ -9,12 +9,12 @@
   "results": [
     {
       "ticker": "352820.KS",
-      "close": 189300.0,
+      "close": 191700.0,
       "date": "2026-12-30",
       "ma": 20,
-      "ma_value": 177740.0,
-      "day_change_pct": 7.5,
-      "distance_pct": 6.5,
+      "ma_value": 177860.0,
+      "day_change_pct": 8.86,
+      "distance_pct": 7.78,
       "company": "하이브",
       "ma_periods": [
         20
@@ -22,12 +22,12 @@
     },
     {
       "ticker": "041510.KQ",
-      "close": 95500.0,
+      "close": 97000.0,
       "date": "2026-12-30",
       "ma": 20,
-      "ma_value": 90985.0,
-      "day_change_pct": 4.83,
-      "distance_pct": 4.96,
+      "ma_value": 91060.0,
+      "day_change_pct": 6.48,
+      "distance_pct": 6.52,
       "company": "에스엠",
       "ma_periods": [
         20
@@ -35,12 +35,12 @@
     },
     {
       "ticker": "302440.KS",
-      "close": 39150.0,
+      "close": 39600.0,
       "date": "2026-12-30",
       "ma": 20,
-      "ma_value": 38050.0,
-      "day_change_pct": 4.26,
-      "distance_pct": 2.89,
+      "ma_value": 38072.5,
+      "day_change_pct": 5.46,
+      "distance_pct": 4.01,
       "company": "SK바이오사이언스",
       "ma_periods": [
         20,
@@ -49,30 +49,29 @@
       ]
     },
     {
-      "ticker": "251270.KS",
-      "close": 33100.0,
+      "ticker": "003670.KS",
+      "close": 185800.0,
       "date": "2026-12-30",
-      "ma": 50,
-      "ma_value": 32441.0,
-      "day_change_pct": 2.8,
-      "distance_pct": 2.03,
-      "company": "넷마블",
+      "ma": 20,
+      "ma_value": 180680.0,
+      "day_change_pct": 3.45,
+      "distance_pct": 2.83,
+      "company": "포스코퓨처엠",
       "ma_periods": [
-        50
+        20
       ]
     },
     {
-      "ticker": "036570.KS",
-      "close": 191800.0,
+      "ticker": "277810.KQ",
+      "close": 555000.0,
       "date": "2026-12-30",
       "ma": 20,
-      "ma_value": 184920.0,
-      "day_change_pct": 2.62,
-      "distance_pct": 3.72,
-      "company": "엔씨소프트",
+      "ma_value": 545850.0,
+      "day_change_pct": 2.97,
+      "distance_pct": 1.68,
+      "company": "레인보우로보틱스",
       "ma_periods": [
-        20,
-        50
+        20
       ]
     }
   ]
