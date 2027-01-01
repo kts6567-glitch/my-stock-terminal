@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-31T02:54:53+00:00",
+  "updated_at_utc": "2027-01-01T03:00:18+00:00",
   "universe": "S&P 500",
   "universe_count": 503,
   "scanned_count": 500,
@@ -12,70 +12,66 @@
     50,
     200
   ],
-  "total_matches": 17,
+  "total_matches": 26,
   "results": [
     {
-      "ticker": "ABT",
-      "close": 111.44,
-      "date": "2026-12-30",
-      "ma": 50,
-      "ma_value": 106.117,
-      "day_change_pct": 4.17,
-      "distance_pct": 5.02,
-      "ma_periods": [
-        50
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "close": 202.44,
-      "date": "2026-12-30",
-      "ma": 50,
-      "ma_value": 198.442,
-      "day_change_pct": 3.79,
-      "distance_pct": 2.01,
-      "ma_periods": [
-        50
-      ]
-    },
-    {
-      "ticker": "LUV",
-      "close": 43.76,
-      "date": "2026-12-30",
+      "ticker": "FCX",
+      "close": 56.3,
+      "date": "2026-12-31",
       "ma": 20,
-      "ma_value": 43.239,
-      "day_change_pct": 2.22,
-      "distance_pct": 1.2,
+      "ma_value": 51.46,
+      "day_change_pct": 12.53,
+      "distance_pct": 9.41,
       "ma_periods": [
-        20,
-        200
-      ]
-    },
-    {
-      "ticker": "NCLH",
-      "close": 17.97,
-      "date": "2026-12-30",
-      "ma": 200,
-      "ma_value": 17.877,
-      "day_change_pct": 2.04,
-      "distance_pct": 0.52,
-      "ma_periods": [
-        200,
-        50
-      ]
-    },
-    {
-      "ticker": "UAL",
-      "close": 109.94,
-      "date": "2026-12-30",
-      "ma": 200,
-      "ma_value": 108.535,
-      "day_change_pct": 1.91,
-      "distance_pct": 1.29,
-      "ma_periods": [
-        200,
-        50,
         20
+      ]
+    },
+    {
+      "ticker": "BG",
+      "close": 91.16,
+      "date": "2026-12-31",
+      "ma": 20,
+      "ma_value": 88.472,
+      "day_change_pct": 3.73,
+      "distance_pct": 3.04,
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "CHRW",
+      "close": 150.23,
+      "date": "2026-12-31",
+      "ma": 20,
+      "ma_value": 144.788,
+      "day_change_pct": 3.31,
+      "distance_pct": 3.76,
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "ADM",
+      "close": 62.85,
+      "date": "2026-12-31",
+      "ma": 20,
+      "ma_value": 62.692,
+      "day_change_pct": 1.34,
+      "distance_pct": 0.25,
+      "ma_periods": [
+        20
+      ]
+    },
+    {
+      "ticker": "CVX",
+      "close": 215.87,
+      "date": "2026-12-31",
+      "ma": 50,
+      "ma_value": 212.875,
+      "day_change_pct": 1.29,
+      "distance_pct": 1.41,
+      "ma_periods": [
+        50
       ]
     }
   ]
